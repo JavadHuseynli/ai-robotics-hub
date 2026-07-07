@@ -1,0 +1,529 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "research": "Research Areas",
+    "solutions": "How It Works",
+    "groups": "Groups",
+    "messages": "Messages",
+    "contact": "Contact",
+    "join": "Join the Platform",
+    "tagline": "International Researchers Group"
+  },
+  "footer": {
+    "description": "A global scientific collaboration platform connecting researchers from countries around the world.",
+    "quote": "\"Let us think together, research together, and build the future together.\"",
+    "rights": "All rights reserved.",
+    "motto": "Science knows no borders.",
+    "platform": "Platform",
+    "joinUs": "Join Us",
+    "links": {
+      "home": "Home",
+      "about": "About",
+      "research": "Research Areas",
+      "solutions": "How It Works",
+      "join": "Join the Platform",
+      "mission": "Our Mission",
+      "vision": "Our Vision",
+      "values": "Our Values"
+    }
+  },
+  "hero": {
+    "label": "Global Scientific Collaboration Platform",
+    "line1": "RESEARCH.",
+    "line2": "COLLABORATE.",
+    "line3": "CREATE.",
+    "description": "<strong>International Hero Researchers Group</strong> — a global scientific collaboration platform bringing together researchers from countries around the world. Write joint research papers, develop international projects, and find collective solutions to global scientific problems.",
+    "joinBtn": "Join the Platform",
+    "missionBtn": "Explore Our Mission",
+    "researchBtn": "Research Areas"
+  },
+  "stats": {
+    "researchers": "Researchers",
+    "countries": "Countries",
+    "fields": "Research Fields",
+    "projects": "Joint Projects"
+  },
+  "whatwedo": {
+    "label": "Core Directions",
+    "title": "The platform's core",
+    "titleHighlight": "areas of activity",
+    "subtitle": "Six key directions that bring researchers together, facilitate knowledge exchange, and strengthen international academic collaboration.",
+    "services": [
+      {
+        "title": "Joint Research",
+        "desc": "Researchers from different countries work together on shared topics, exchange ideas, and produce strong scientific results."
+      },
+      {
+        "title": "Scientific Paper Writing",
+        "desc": "International scientific papers are prepared as a team, with structure, methodology, and findings shaped to meet academic standards."
+      },
+      {
+        "title": "Global Network",
+        "desc": "Researchers connect with academics from different countries and gain ongoing opportunities for international scientific collaboration."
+      },
+      {
+        "title": "Young Researchers",
+        "desc": "Mentorship, guidance, and academic development opportunities are created for early-career researchers."
+      },
+      {
+        "title": "Knowledge Exchange",
+        "desc": "Members share their academic knowledge, research methods, writing experience, and field-specific approaches."
+      },
+      {
+        "title": "Project Development",
+        "desc": "New research projects are formed across various scientific fields and submitted to conferences and international journals."
+      }
+    ]
+  },
+  "process": {
+    "label": "How the Platform Works",
+    "title": "Join.",
+    "titleHighlight": "Research.",
+    "titleEnd": "Create.",
+    "subtitle": "Become part of international scientific collaboration in four simple steps.",
+    "joinBtn": "Join Scientific Collaboration",
+    "steps": [
+      {
+        "title": "Join a Group",
+        "desc": "Present your research area, interests, and academic goals to join the platform online."
+      },
+      {
+        "title": "Build a Team",
+        "desc": "Groups are formed based on research topics. Each team works in a specific scientific direction."
+      },
+      {
+        "title": "Research & Write",
+        "desc": "Researchers collect data, analyze, write papers, and adapt findings to academic format."
+      },
+      {
+        "title": "Present Results",
+        "desc": "The completed scientific works can be submitted to international conferences, journals, and academic platforms."
+      }
+    ]
+  },
+  "about": {
+    "label": "About Us",
+    "title": "Science",
+    "titleHighlight": "knows no borders",
+    "desc1": "The International Hero Researchers Group is a scientific collaboration platform that brings together researchers, scientists, academics, students, and young investigators from countries around the world.",
+    "desc2": "The platform's main goal is to create conditions for conducting scientific research in a more accessible, systematic, and international manner. Here researchers share their knowledge, work together on new projects, prepare scientific papers, and build strong connections for academic development.",
+    "missionTitle": "Our Mission",
+    "missionDesc": "Our mission is to bring together the knowledge, experience, and ideas of researchers to find collective solutions to global scientific problems. We believe that great scientific results emerge more powerfully through collaboration, exchange of ideas, and shared goals.",
+    "visionTitle": "Our Vision",
+    "visionDesc": "Our vision is to build a strong, sustainable, and productive network of scientific collaboration among researchers around the world. We aim for this platform to become a center for international scientific papers, research projects, and academic seminars.",
+    "valuesTitle": "Our Values",
+    "outcomesTitle": "Expected Outcomes",
+    "ctaTitle": "Be part of the global scientific community",
+    "ctaDesc": "Share your research field, build a team, and join international scientific collaboration.",
+    "ctaBtn": "Apply Now",
+    "values": [
+      {
+        "title": "Collaboration",
+        "desc": "We believe scientific success begins with collaboration. Great scientific results emerge powerfully through shared goals."
+      },
+      {
+        "title": "Transparency",
+        "desc": "Open communication and proper work allocation play an important role in the research process. Clear communication is established at every step."
+      },
+      {
+        "title": "Quality",
+        "desc": "Every scientific work must be prepared with quality and purpose, in line with academic standards. We do not accept mediocre results."
+      },
+      {
+        "title": "Innovation",
+        "desc": "New ideas, new approaches, and modern research methods are one of the core principles of our platform."
+      },
+      {
+        "title": "International Perspective",
+        "desc": "Science knows no borders. That is why our platform is built on global thinking and international collaboration."
+      },
+      {
+        "title": "Sustainability",
+        "desc": "The scientific connections we build and the results we achieve create a forward-looking, sustainable knowledge ecosystem."
+      }
+    ],
+    "outcomes": [
+      "Strengthening international scientific collaboration",
+      "Building connections between researchers from different countries",
+      "Preparing high-quality scientific papers",
+      "Generating new research projects",
+      "Supporting academic development of young researchers",
+      "Sharing scientific knowledge and experience",
+      "Seeking collective solutions to global problems",
+      "Forming a more active and productive academic community"
+    ]
+  },
+  "strategy": {
+    "label": "Our Strategy",
+    "title": "Our",
+    "titleHighlight": "roadmap",
+    "subtitle": "IHRG's short, medium, and long-term goals — a step-by-step plan for building scientific collaboration.",
+    "phases": [
+      {
+        "num": "01",
+        "tag": "Short-term",
+        "title": "Community Building",
+        "desc": "Attract researchers from around the world to the platform and form the first groups by research area.",
+        "items": [
+          "100+ researcher registrations",
+          "Groups across 12 fields",
+          "International member network",
+          "First introductory meetings"
+        ]
+      },
+      {
+        "num": "02",
+        "tag": "Mid-term",
+        "title": "Joint Research",
+        "desc": "Teams begin active research, scientific papers are prepared, and participation in conferences begins.",
+        "items": [
+          "First joint papers",
+          "Conference presentations",
+          "Peer-review process",
+          "Journal publications"
+        ]
+      },
+      {
+        "num": "03",
+        "tag": "Long-term",
+        "title": "Global Impact",
+        "desc": "IHRG becomes an international academic platform — lasting partnerships, grant projects, academic seminars.",
+        "items": [
+          "International recognition",
+          "Grant projects",
+          "Academic partnerships",
+          "Sustainable knowledge ecosystem"
+        ]
+      }
+    ],
+    "ctaText": "Be part of this strategy",
+    "ctaBtn": "Join the Platform"
+  },
+  "research": {
+    "label": "Research Areas",
+    "title": "Scientific fields we can",
+    "titleHighlight": "explore together",
+    "subtitle": "The IHRG platform covers various academic fields. You can become part of the global team by choosing one of the directions below.",
+    "ctaTitle": "Choose your field",
+    "ctaDesc": "Indicate which scientific direction you want to research during registration.",
+    "ctaBtn": "Register",
+    "areas": [
+      {
+        "title": "Technology & Artificial Intelligence",
+        "desc": "Joint research in AI, machine learning, deep learning, and technological innovation."
+      },
+      {
+        "title": "Data Analytics & Business Intelligence",
+        "desc": "Big data analysis, visualization, and data-driven business decision making."
+      },
+      {
+        "title": "Cybersecurity",
+        "desc": "Digital security, encryption, and prevention of cyberattacks."
+      },
+      {
+        "title": "Education & Pedagogy",
+        "desc": "Research on educational methods, digital learning, and academic development."
+      },
+      {
+        "title": "Healthcare & Medical Sciences",
+        "desc": "Medical research, disease prevention, and analysis of healthcare systems."
+      },
+      {
+        "title": "Social Sciences",
+        "desc": "Research on society, behavior, politics, culture, and social change."
+      },
+      {
+        "title": "Economics & Management",
+        "desc": "Economic development, management models, financial analysis, and policy research."
+      },
+      {
+        "title": "Engineering",
+        "desc": "Problem solving, innovation, and practical research across engineering disciplines."
+      },
+      {
+        "title": "Ecology & Environment",
+        "desc": "Climate change, ecosystem conservation, and sustainable development research."
+      },
+      {
+        "title": "Humanities",
+        "desc": "Academic research in history, philosophy, literature, linguistics, and culture."
+      },
+      {
+        "title": "Innovation & Startups",
+        "desc": "New business models, entrepreneurship, technology startups, and innovation ecosystems."
+      },
+      {
+        "title": "Digital Transformation",
+        "desc": "Research on digitalization processes and digital change in public and business sectors."
+      }
+    ]
+  },
+  "solutions": {
+    "label": "How It Works",
+    "title": "Step-by-step",
+    "titleHighlight": "research process",
+    "subtitle": "The platform's working principle, the content of each step, and the benefits for members.",
+    "benefitsTitle": "Membership Benefits",
+    "ctaTitle": "Ready?",
+    "ctaDesc": "Join the international research group and accelerate your academic development.",
+    "ctaBtn": "Join Now",
+    "steps": [
+      {
+        "num": "01",
+        "title": "Researchers Join the Online Group",
+        "desc": "Members join the platform online and present their research areas, interests, and academic goals.",
+        "features": [
+          "Note your research area",
+          "Show your academic status",
+          "Share your interests",
+          "Create a profile"
+        ]
+      },
+      {
+        "num": "02",
+        "title": "Teams Form by Field",
+        "desc": "Groups are created according to research topics. Each team works in a specific scientific direction.",
+        "features": [
+          "Find a fitting team",
+          "Members from different countries",
+          "Field specialization",
+          "Active groups"
+        ]
+      },
+      {
+        "num": "03",
+        "title": "Topic & Research Plan is Prepared",
+        "desc": "Team members choose a topic, define objectives, set methodology, and divide up the work.",
+        "features": [
+          "Joint topic selection",
+          "Building methodology",
+          "Work allocation",
+          "Timeline"
+        ]
+      },
+      {
+        "num": "04",
+        "title": "Work on the Paper & Project",
+        "desc": "Researchers collect data, analyze, write papers, and adapt results to academic format.",
+        "features": [
+          "Data collection",
+          "Joint analysis",
+          "Academic writing",
+          "Peer review"
+        ]
+      },
+      {
+        "num": "05",
+        "title": "Results Presented Internationally",
+        "desc": "Completed scientific works can be submitted to international conferences, journals, and academic platforms.",
+        "features": [
+          "Conference presentations",
+          "Journal publications",
+          "Academic platforms",
+          "International recognition"
+        ]
+      }
+    ],
+    "benefits": [
+      {
+        "title": "International Connections",
+        "desc": "Meet researchers from different countries and build new scientific relationships."
+      },
+      {
+        "title": "Teamwork",
+        "desc": "Researchers work not alone, but as a team, achieving stronger results."
+      },
+      {
+        "title": "Scientific Writing Skills",
+        "desc": "Skills in writing papers, building structure, and using academic language are developed."
+      },
+      {
+        "title": "Participation in New Projects",
+        "desc": "Join scientific projects across various fields and create new initiatives."
+      },
+      {
+        "title": "Academic Development",
+        "desc": "The platform helps young researchers enter the academic world more easily."
+      },
+      {
+        "title": "Global Impact",
+        "desc": "Prepare internationally recognized academic works and establish yourself in the scientific community."
+      }
+    ]
+  },
+  "contact": {
+    "label": "Registration",
+    "title": "Join",
+    "titleHighlight": "the platform",
+    "subtitle": "Enter your ORCID iD, have your profile auto-filled, then complete registration.",
+    "orcidSection": "ORCID iD",
+    "orcidPlaceholder": "0000-0000-0000-0000",
+    "orcidBtn": "Search",
+    "orcidSearching": "Searching...",
+    "orcidNotFound": "ORCID not found. Enter your information manually.",
+    "orcidFound": "ORCID profile found",
+    "nameLabel": "Full Name",
+    "namePlaceholder": "Enter your first and last name",
+    "emailLabel": "Email",
+    "emailPlaceholder": "email@example.com",
+    "countryLabel": "Country",
+    "countryPlaceholder": "Select a country...",
+    "statusLabel": "Academic Status",
+    "statusOptions": [
+      "Student (Bachelor)",
+      "Master's student",
+      "PhD Candidate",
+      "Post-doctoral",
+      "Professor / Lecturer",
+      "Independent Researcher",
+      "Other"
+    ],
+    "areaLabel": "Research Area",
+    "areaOptions": [
+      "Technology & Artificial Intelligence",
+      "Data Analytics",
+      "Cybersecurity",
+      "Education & Pedagogy",
+      "Healthcare & Medicine",
+      "Social Sciences",
+      "Economics & Management",
+      "Engineering",
+      "Ecology",
+      "Humanities",
+      "Innovation & Startups",
+      "Digital Transformation",
+      "Other"
+    ],
+    "messageLabel": "Brief Note (optional)",
+    "messagePlaceholder": "Your research interests, expectations...",
+    "submitBtn": "Complete Registration",
+    "submitting": "Submitting...",
+    "successTitle": "Registration Complete!",
+    "successDesc": "Thank you for joining the platform. We will be in touch soon.",
+    "errorDuplicate": "This ORCID is already registered.",
+    "errorEmailDuplicate": "This email is already registered.",
+    "errorGeneral": "An error occurred. Please try again.",
+    "requiredNote": "Registration becomes active after successful ORCID search.",
+    "bioLabel": "Bio",
+    "keywordsLabel": "Keywords",
+    "institutionLabel": "Institution",
+    "roleLabel": "Role",
+    "orgLabel": "Organization",
+    "whoCanJoinTitle": "Who Can Join?",
+    "whoCanJoin": [
+      "Researchers",
+      "Academics",
+      "University lecturers",
+      "Master's and PhD students",
+      "Undergraduate students",
+      "Young researchers",
+      "Independent scientific researchers",
+      "Persons wishing to write scientific articles",
+      "Professionals seeking international collaboration"
+    ],
+    "orcidExplainTitle": "What is ORCID iD?",
+    "orcidExplainDesc": "ORCID is a free unique ID that internationally identifies researchers. If you don't have an account",
+    "quote": "\"Think together, research together, create the future together.\"",
+    "regTypeTitle": "Choose registration type",
+    "regTypeResearcher": "Researcher / Academic",
+    "regTypeResearcherDesc": "Register with ORCID iD — you will be accepted into a research group",
+    "regTypeOther": "Other",
+    "regTypeOtherDesc": "Email only — you will not be added to research groups",
+    "regTypeOtherNote": "Membership in research groups is not available for this category.",
+    "changeBtn": "Change",
+    "requiredTag": "Required",
+    "verifiedTag": "✓ Verified",
+    "selectPlaceholder": "Select...",
+    "orcidFormatError": "Invalid format — correct format: 0000-0000-0000-0000",
+    "errorOrcidRequired": "Please search and verify your ORCID iD.",
+    "errorNetwork": "Network error. Please try again.",
+    "viewGroupsBtn": "View research groups →",
+    "activeMembersPrefix": "Currently",
+    "activeMembersSuffix": "researchers have joined the platform",
+    "memberText": "You are member #{n} of the platform!",
+    "backBtn": "Back",
+    "gateSignInTitle": "Already a member?",
+    "gateSignInDesc": "Sign in to your account",
+    "gateSignUpTitle": "New here?",
+    "gateSignUpDesc": "Register with your ORCID iD",
+    "signInTitle": "Sign",
+    "signInTitleHighlight": "In",
+    "signInSubtitle": "Enter your ORCID iD to access your account",
+    "signInVerifyBtn": "Sign In",
+    "signInVerifying": "Verifying...",
+    "signInNotFound": "No registration found with this ORCID. Please sign up first.",
+    "alreadyLoggedInTitle": "Welcome back!",
+    "alreadyLoggedInDesc": "You are signed in. Visit your research group.",
+    "signOutLink": "Sign out",
+    "myGroupBtn": "My Group",
+    "signUpLink": "Sign up",
+    "signInMethod": "Choose sign-in method",
+    "signInOrcidCard": "ORCID iD",
+    "signInOrcidCardDesc": "Sign in as a researcher",
+    "signInGoogleCard": "Google",
+    "signInGoogleCardDesc": "Sign in as a supporter",
+    "googleEmailInput": "Google Email",
+    "googleEmailInputPlaceholder": "email@gmail.com",
+    "googleSignInBtn": "Sign In",
+    "googleNotFound": "No registration found with this email. Please sign up first.",
+    "roleResearcher": "Researcher",
+    "roleSupporter": "Supporter",
+    "supporterNote": "Supporters cannot join groups as researchers, but can support research activities.",
+    "alreadyLoggedInSupporterTitle": "Supporter account",
+    "alreadyLoggedInSupporterDesc": "You are signed in via Google. You can follow and support research groups.",
+    "regTypeSupporterTitle": "Supporter",
+    "regTypeSupporterDesc": "Email registration — follow and support research",
+    "supporterNameLabel": "Full Name",
+    "supporterNamePlaceholder": "Enter your name",
+    "supporterSubmitBtn": "Register",
+    "supporterSuccessTitle": "Welcome!",
+    "supporterSuccessDesc": "You have registered as a supporter."
+  },
+  "groups": {
+    "label": "Research Groups",
+    "title": "Teams by",
+    "titleHighlight": "field",
+    "subtitle": "Researchers who join the platform are automatically grouped by their research area.",
+    "totalLabel": "Total registered researchers",
+    "activeGroups": "Active groups",
+    "avgMembers": "Avg members/group",
+    "emptyTitle": "No groups formed yet",
+    "emptyDesc": "You could be the first researcher!",
+    "emptyBtn": "Register",
+    "ctaDesc": "Not registered yet?",
+    "ctaBtn": "Join the Platform",
+    "memberBtn": "Send message",
+    "members": "researchers",
+    "memberCount": "members",
+    "identifyTitle": "Find Your Group",
+    "identifyDesc": "Enter your ORCID iD to see the group you belong to",
+    "identifyBtn": "Find",
+    "yourGroupTitle": "Your Group",
+    "notMemberError": "No member found in any group with this ORCID.",
+    "logoutBtn": "Sign out",
+    "allGroupsTitle": "All Groups"
+  },
+  "messages": {
+    "label": "Messages",
+    "title": "In",
+    "titleHighlight": "box",
+    "subtitle": "Enter your ORCID iD to read messages sent to you.",
+    "orcidLabel": "ORCID iD",
+    "checkBtn": "Check",
+    "noMessages": "No messages",
+    "noMessagesDesc": "No one has sent you a message yet.",
+    "found": "messages found",
+    "sendTitle": "Send a message",
+    "senderName": "Your name",
+    "senderOrcid": "Your ORCID iD",
+    "messageText": "Your message",
+    "sendBtn": "Send Message",
+    "sending": "Sending...",
+    "sentTitle": "Message sent!",
+    "sentDesc": "will receive an email notification.",
+    "closeBtn": "Close",
+    "networkError": "Network error.",
+    "generalError": "An error occurred."
+  }
+}

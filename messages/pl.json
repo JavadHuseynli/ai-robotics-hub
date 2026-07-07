@@ -1,0 +1,529 @@
+{
+  "nav": {
+    "home": "Strona Główna",
+    "about": "O Nas",
+    "research": "Obszary Badań",
+    "solutions": "Jak To Działa",
+    "groups": "Grupy",
+    "messages": "Wiadomości",
+    "contact": "Kontakt",
+    "join": "Dołącz do Platformy",
+    "tagline": "Międzynarodowa Grupa Badaczy"
+  },
+  "footer": {
+    "description": "Globalna platforma współpracy naukowej łącząca badaczy z całego świata.",
+    "quote": "\"Myślmy razem, badajmy razem, budujmy przyszłość razem.\"",
+    "rights": "Wszelkie prawa zastrzeżone.",
+    "motto": "Nauka nie zna granic.",
+    "platform": "Platforma",
+    "joinUs": "Dołącz",
+    "links": {
+      "home": "Strona Główna",
+      "about": "O Nas",
+      "research": "Obszary Badań",
+      "solutions": "Jak To Działa",
+      "join": "Dołącz do Platformy",
+      "mission": "Nasza Misja",
+      "vision": "Nasza Wizja",
+      "values": "Nasze Wartości"
+    }
+  },
+  "hero": {
+    "label": "Globalna Platforma Współpracy Naukowej",
+    "line1": "BADAJ.",
+    "line2": "WSPÓŁPRACUJ.",
+    "line3": "TWÓRZ.",
+    "description": "<strong>International Hero Researchers Group</strong> — globalna platforma współpracy naukowej łącząca badaczy z całego świata. Pisz wspólne artykuły naukowe, rozwijaj projekty międzynarodowe i znajdź zbiorowe rozwiązania globalnych problemów naukowych.",
+    "joinBtn": "Dołącz do Platformy",
+    "missionBtn": "Odkryj Naszą Misję",
+    "researchBtn": "Obszary Badań"
+  },
+  "stats": {
+    "researchers": "Badaczy",
+    "countries": "Krajów",
+    "fields": "Dziedzin Naukowych",
+    "projects": "Wspólnych Projektów"
+  },
+  "whatwedo": {
+    "label": "Główne Kierunki",
+    "title": "Główne obszary",
+    "titleHighlight": "działalności platformy",
+    "subtitle": "Sześć kluczowych kierunków łączących badaczy, ułatwiających wymianę wiedzy i wzmacniających międzynarodową współpracę akademicką.",
+    "services": [
+      {
+        "title": "Wspólne Badania",
+        "desc": "Badacze z różnych krajów pracują razem nad wspólnymi tematami, wymieniają się pomysłami i osiągają silne wyniki naukowe."
+      },
+      {
+        "title": "Pisanie Artykułów Naukowych",
+        "desc": "Międzynarodowe artykuły naukowe są przygotowywane zespołowo, ze strukturą, metodologią i wynikami zgodnymi ze standardami akademickimi."
+      },
+      {
+        "title": "Globalna Sieć",
+        "desc": "Badacze nawiązują kontakty z akademikami z różnych krajów i uzyskują ciągłe możliwości międzynarodowej współpracy naukowej."
+      },
+      {
+        "title": "Młodzi Badacze",
+        "desc": "Tworzone są możliwości mentoringu, wskazówek i rozwoju akademickiego dla początkujących badaczy."
+      },
+      {
+        "title": "Wymiana Wiedzy",
+        "desc": "Członkowie dzielą się wiedzą akademicką, metodami badań, doświadczeniem pisarskim i podejściami specyficznymi dla danej dziedziny."
+      },
+      {
+        "title": "Rozwój Projektów",
+        "desc": "Nowe projekty badawcze powstają w różnych dziedzinach naukowych i są zgłaszane na konferencje i do międzynarodowych czasopism."
+      }
+    ]
+  },
+  "process": {
+    "label": "Jak Działa Platforma",
+    "title": "Dołącz.",
+    "titleHighlight": "Badaj.",
+    "titleEnd": "Twórz.",
+    "subtitle": "Stań się częścią międzynarodowej współpracy naukowej w czterech prostych krokach.",
+    "joinBtn": "Dołącz do Współpracy Naukowej",
+    "steps": [
+      {
+        "title": "Dołącz do Grupy",
+        "desc": "Przedstaw swój obszar badań, zainteresowania i cele akademickie, aby dołączyć do platformy online."
+      },
+      {
+        "title": "Zbuduj Zespół",
+        "desc": "Grupy są tworzone na podstawie tematów badawczych. Każdy zespół pracuje w określonym kierunku naukowym."
+      },
+      {
+        "title": "Badaj i Pisz",
+        "desc": "Badacze zbierają dane, analizują, piszą artykuły i dostosowują wyniki do formatu akademickiego."
+      },
+      {
+        "title": "Prezentuj Wyniki",
+        "desc": "Ukończone prace naukowe można zgłaszać na konferencje międzynarodowe, do czasopism i platform akademickich."
+      }
+    ]
+  },
+  "about": {
+    "label": "O Nas",
+    "title": "Nauka",
+    "titleHighlight": "nie zna granic",
+    "desc1": "International Hero Researchers Group to platforma współpracy naukowej łącząca badaczy, naukowców, akademików, studentów i młodych badaczy z całego świata.",
+    "desc2": "Głównym celem platformy jest stworzenie warunków do prowadzenia badań naukowych w sposób bardziej dostępny, systematyczny i międzynarodowy.",
+    "missionTitle": "Nasza Misja",
+    "missionDesc": "Naszą misją jest łączenie wiedzy, doświadczenia i pomysłów badaczy w celu znajdowania zbiorowych rozwiązań globalnych problemów naukowych.",
+    "visionTitle": "Nasza Wizja",
+    "visionDesc": "Naszą wizją jest budowanie silnej, zrównoważonej i produktywnej sieci współpracy naukowej wśród badaczy z całego świata.",
+    "valuesTitle": "Nasze Wartości",
+    "outcomesTitle": "Oczekiwane Wyniki",
+    "ctaTitle": "Bądź częścią globalnej społeczności naukowej",
+    "ctaDesc": "Podziel się swoją dziedziną badań, zbuduj zespół i dołącz do międzynarodowej współpracy naukowej.",
+    "ctaBtn": "Aplikuj Teraz",
+    "values": [
+      {
+        "title": "Współpraca",
+        "desc": "Wierzymy, że sukces naukowy zaczyna się od współpracy. Wielkie wyniki naukowe powstają przez wspólne cele."
+      },
+      {
+        "title": "Przejrzystość",
+        "desc": "Otwarta komunikacja i właściwy podział pracy odgrywają ważną rolę w procesie badawczym."
+      },
+      {
+        "title": "Jakość",
+        "desc": "Każda praca naukowa musi być przygotowana z jakością i celem, zgodnie ze standardami akademickimi."
+      },
+      {
+        "title": "Innowacja",
+        "desc": "Nowe idee, nowe podejścia i nowoczesne metody badań to jeden z głównych zasad naszej platformy."
+      },
+      {
+        "title": "Perspektywa Międzynarodowa",
+        "desc": "Nauka nie zna granic. Dlatego nasza platforma jest zbudowana na globalnym myśleniu i współpracy międzynarodowej."
+      },
+      {
+        "title": "Zrównoważony Rozwój",
+        "desc": "Naukowe więzi, które budujemy i wyniki, które osiągamy tworzą trwały ekosystem wiedzy zorientowany na przyszłość."
+      }
+    ],
+    "outcomes": [
+      "Wzmocnienie międzynarodowej współpracy naukowej",
+      "Budowanie połączeń między badaczami z różnych krajów",
+      "Przygotowanie wysokiej jakości artykułów naukowych",
+      "Generowanie nowych projektów badawczych",
+      "Wspieranie rozwoju akademickiego młodych badaczy",
+      "Dzielenie się wiedzą naukową i doświadczeniem",
+      "Poszukiwanie zbiorowych rozwiązań globalnych problemów",
+      "Tworzenie bardziej aktywnej i produktywnej społeczności akademickiej"
+    ]
+  },
+  "strategy": {
+    "label": "Nasza Strategia",
+    "title": "Nasza",
+    "titleHighlight": "mapa drogowa",
+    "subtitle": "Krótko-, średnio- i długoterminowe cele IHRG — plan budowania współpracy naukowej krok po kroku.",
+    "phases": [
+      {
+        "num": "01",
+        "tag": "Krótkoterminowy",
+        "title": "Budowanie Społeczności",
+        "desc": "Przyciąganie badaczy z całego świata i tworzenie pierwszych grup według obszarów badawczych.",
+        "items": [
+          "100+ zarejestrowanych badaczy",
+          "Grupy w 12 dziedzinach",
+          "Międzynarodowa sieć członków",
+          "Pierwsze spotkania zapoznawcze"
+        ]
+      },
+      {
+        "num": "02",
+        "tag": "Średnioterminowy",
+        "title": "Wspólne Badania",
+        "desc": "Zespoły rozpoczynają aktywne badania, przygotowywane są artykuły naukowe i uczestnictwo w konferencjach.",
+        "items": [
+          "Pierwsze wspólne artykuły",
+          "Prezentacje na konferencjach",
+          "Proces peer-review",
+          "Publikacje w czasopismach"
+        ]
+      },
+      {
+        "num": "03",
+        "tag": "Długoterminowy",
+        "title": "Globalny Wpływ",
+        "desc": "IHRG staje się międzynarodową platformą akademicką — trwałe partnerstwa, projekty grantowe, seminaria.",
+        "items": [
+          "Międzynarodowe uznanie",
+          "Projekty grantowe",
+          "Partnerstwa akademickie",
+          "Zrównoważony ekosystem wiedzy"
+        ]
+      }
+    ],
+    "ctaText": "Bądź częścią tej strategii",
+    "ctaBtn": "Dołącz do Platformy"
+  },
+  "research": {
+    "label": "Obszary Badań",
+    "title": "Dziedziny naukowe, które możemy",
+    "titleHighlight": "eksplorować razem",
+    "subtitle": "Platforma IHRG obejmuje różne dziedziny akademickie. Możesz stać się częścią globalnego zespołu, wybierając jeden z poniższych kierunków.",
+    "ctaTitle": "Wybierz swoją dziedzinę",
+    "ctaDesc": "Wskaż kierunek naukowy, w którym chcesz prowadzić badania podczas rejestracji.",
+    "ctaBtn": "Zarejestruj się",
+    "areas": [
+      {
+        "title": "Technologia i Sztuczna Inteligencja",
+        "desc": "Wspólne badania w zakresie AI, uczenia maszynowego, głębokiego uczenia i innowacji technologicznych."
+      },
+      {
+        "title": "Analityka Danych i Business Intelligence",
+        "desc": "Analiza big data, wizualizacja i podejmowanie decyzji biznesowych opartych na danych."
+      },
+      {
+        "title": "Cyberbezpieczeństwo",
+        "desc": "Bezpieczeństwo cyfrowe, szyfrowanie i zapobieganie cyberatakom."
+      },
+      {
+        "title": "Edukacja i Pedagogika",
+        "desc": "Badania nad metodami edukacyjnymi, cyfrowym uczeniem się i rozwojem akademickim."
+      },
+      {
+        "title": "Ochrona Zdrowia i Nauki Medyczne",
+        "desc": "Badania medyczne, profilaktyka chorób i analiza systemów opieki zdrowotnej."
+      },
+      {
+        "title": "Nauki Społeczne",
+        "desc": "Badania nad społeczeństwem, zachowaniem, polityką, kulturą i zmianami społecznymi."
+      },
+      {
+        "title": "Ekonomia i Zarządzanie",
+        "desc": "Rozwój gospodarczy, modele zarządzania, analiza finansowa i badania polityczne."
+      },
+      {
+        "title": "Inżynieria",
+        "desc": "Rozwiązywanie problemów, innowacje i praktyczne badania w dyscyplinach inżynieryjnych."
+      },
+      {
+        "title": "Ekologia i Środowisko",
+        "desc": "Zmiany klimatyczne, ochrona ekosystemów i badania nad zrównoważonym rozwojem."
+      },
+      {
+        "title": "Nauki Humanistyczne",
+        "desc": "Badania akademickie w historii, filozofii, literaturze, językoznawstwie i kulturze."
+      },
+      {
+        "title": "Innowacje i Startupy",
+        "desc": "Nowe modele biznesowe, przedsiębiorczość, startupy technologiczne i ekosystemy innowacji."
+      },
+      {
+        "title": "Transformacja Cyfrowa",
+        "desc": "Badania nad procesami cyfryzacji i cyfrową transformacją w sektorach publicznym i prywatnym."
+      }
+    ]
+  },
+  "solutions": {
+    "label": "Jak To Działa",
+    "title": "Krok po kroku",
+    "titleHighlight": "proces badawczy",
+    "subtitle": "Zasada działania platformy, zawartość każdego kroku i korzyści dla członków.",
+    "benefitsTitle": "Korzyści z Członkostwa",
+    "ctaTitle": "Gotowi?",
+    "ctaDesc": "Dołącz do międzynarodowej grupy badawczej i przyspiesz swój rozwój akademicki.",
+    "ctaBtn": "Dołącz Teraz",
+    "steps": [
+      {
+        "num": "01",
+        "title": "Badacze Dołączają do Grupy Online",
+        "desc": "Członkowie dołączają do platformy online i przedstawiają swoje obszary badań, zainteresowania i cele akademickie.",
+        "features": [
+          "Zaznacz obszar badań",
+          "Pokaż status akademicki",
+          "Podziel się zainteresowaniami",
+          "Utwórz profil"
+        ]
+      },
+      {
+        "num": "02",
+        "title": "Zespoły Formują się Według Dziedzin",
+        "desc": "Grupy są tworzone zgodnie z tematami badawczymi. Każdy zespół pracuje w określonym kierunku naukowym.",
+        "features": [
+          "Znajdź pasujący zespół",
+          "Członkowie z różnych krajów",
+          "Specjalizacja dziedzinowa",
+          "Aktywne grupy"
+        ]
+      },
+      {
+        "num": "03",
+        "title": "Przygotowanie Planu Badań",
+        "desc": "Członkowie zespołu wybierają temat, definiują cele, ustalają metodologię i dzielą pracę.",
+        "features": [
+          "Wspólny wybór tematu",
+          "Budowanie metodologii",
+          "Podział pracy",
+          "Harmonogram"
+        ]
+      },
+      {
+        "num": "04",
+        "title": "Praca nad Artykułem i Projektem",
+        "desc": "Badacze zbierają dane, analizują, piszą artykuły i dostosowują wyniki do formatu akademickiego.",
+        "features": [
+          "Zbieranie danych",
+          "Wspólna analiza",
+          "Pisanie akademickie",
+          "Recenzja"
+        ]
+      },
+      {
+        "num": "05",
+        "title": "Wyniki Prezentowane Międzynarodowo",
+        "desc": "Ukończone prace naukowe można zgłaszać na konferencje, do czasopism i platform akademickich.",
+        "features": [
+          "Prezentacje na konferencjach",
+          "Publikacje w czasopismach",
+          "Platformy akademickie",
+          "Uznanie międzynarodowe"
+        ]
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Połączenia Międzynarodowe",
+        "desc": "Poznaj badaczy z różnych krajów i buduj nowe relacje naukowe."
+      },
+      {
+        "title": "Praca Zespołowa",
+        "desc": "Badacze pracują nie sami, ale jako zespół, osiągając silniejsze wyniki."
+      },
+      {
+        "title": "Umiejętności Pisania Naukowego",
+        "desc": "Rozwijane są umiejętności pisania artykułów, budowania struktury i używania języka akademickiego."
+      },
+      {
+        "title": "Uczestnictwo w Nowych Projektach",
+        "desc": "Dołącz do projektów naukowych w różnych dziedzinach i twórz nowe inicjatywy."
+      },
+      {
+        "title": "Rozwój Akademicki",
+        "desc": "Platforma pomaga młodym badaczom łatwiej wejść w świat akademicki."
+      },
+      {
+        "title": "Globalny Wpływ",
+        "desc": "Przygotuj uznane międzynarodowo prace akademickie i zaistniej w społeczności naukowej."
+      }
+    ]
+  },
+  "contact": {
+    "label": "Rejestracja",
+    "title": "Dołącz do",
+    "titleHighlight": "platformy",
+    "subtitle": "Wpisz swój ORCID iD, pozwól wypełnić swój profil automatycznie, a następnie zakończ rejestrację.",
+    "orcidSection": "ORCID iD",
+    "orcidPlaceholder": "0000-0000-0000-0000",
+    "orcidBtn": "Szukaj",
+    "orcidSearching": "Wyszukiwanie...",
+    "orcidNotFound": "ORCID nie znaleziony. Wpisz swoje dane ręcznie.",
+    "orcidFound": "Profil ORCID znaleziony",
+    "nameLabel": "Imię i Nazwisko",
+    "namePlaceholder": "Wpisz swoje imię i nazwisko",
+    "emailLabel": "Email",
+    "emailPlaceholder": "email@example.com",
+    "countryLabel": "Kraj",
+    "countryPlaceholder": "Wybierz kraj...",
+    "statusLabel": "Status Akademicki",
+    "statusOptions": [
+      "Student (Licencjat)",
+      "Magistrant",
+      "Doktorant (PhD)",
+      "Post-doktorat",
+      "Profesor / Wykładowca",
+      "Niezależny Badacz",
+      "Inne"
+    ],
+    "areaLabel": "Obszar Badań",
+    "areaOptions": [
+      "Technologia i AI",
+      "Analityka Danych",
+      "Cyberbezpieczeństwo",
+      "Edukacja i Pedagogika",
+      "Ochrona Zdrowia i Medycyna",
+      "Nauki Społeczne",
+      "Ekonomia i Zarządzanie",
+      "Inżynieria",
+      "Ekologia",
+      "Nauki Humanistyczne",
+      "Innowacje i Startupy",
+      "Transformacja Cyfrowa",
+      "Inne"
+    ],
+    "messageLabel": "Krótka Notatka (opcjonalnie)",
+    "messagePlaceholder": "Twoje zainteresowania badawcze, oczekiwania...",
+    "submitBtn": "Zakończ Rejestrację",
+    "submitting": "Wysyłanie...",
+    "successTitle": "Rejestracja Zakończona!",
+    "successDesc": "Dziękujemy za dołączenie do platformy. Wkrótce się skontaktujemy.",
+    "errorDuplicate": "Ten ORCID jest już zarejestrowany.",
+    "errorEmailDuplicate": "Ten email jest już zarejestrowany.",
+    "errorGeneral": "Wystąpił błąd. Spróbuj ponownie.",
+    "requiredNote": "Rejestracja staje się aktywna po pomyślnym wyszukaniu ORCID.",
+    "bioLabel": "Bio",
+    "keywordsLabel": "Słowa kluczowe",
+    "institutionLabel": "Instytucja",
+    "roleLabel": "Stanowisko",
+    "orgLabel": "Organizacja",
+    "whoCanJoinTitle": "Kto Może Dołączyć?",
+    "whoCanJoin": [
+      "Badacze",
+      "Akademicy",
+      "Wykładowcy akademiccy",
+      "Studenci magisterski i doktoranccy",
+      "Studenci licencjaccy",
+      "Młodzi badacze",
+      "Niezależni badacze naukowi",
+      "Osoby pragnące pisać artykuły naukowe",
+      "Specjaliści poszukujący współpracy międzynarodowej"
+    ],
+    "orcidExplainTitle": "Czym jest ORCID iD?",
+    "orcidExplainDesc": "ORCID to bezpłatny unikalny identyfikator, który identyfikuje badaczy na poziomie międzynarodowym. Jeśli nie masz konta",
+    "quote": "\"Myślmy razem, badajmy razem, twórzmy razem przyszłość.\"",
+    "regTypeTitle": "Wybierz typ rejestracji",
+    "regTypeResearcher": "Badacz / Akademik",
+    "regTypeResearcherDesc": "Zarejestruj się z ORCID iD — zostaniesz przyjęty do grupy badawczej",
+    "regTypeOther": "Inny",
+    "regTypeOtherDesc": "Tylko email — nie zostaniesz dodany do grup badawczych",
+    "regTypeOtherNote": "Członkostwo w grupach badawczych nie jest dostępne dla tej kategorii.",
+    "changeBtn": "Zmień",
+    "requiredTag": "Wymagane",
+    "verifiedTag": "✓ Zweryfikowano",
+    "selectPlaceholder": "Wybierz...",
+    "orcidFormatError": "Nieprawidłowy format — prawidłowy format: 0000-0000-0000-0000",
+    "errorOrcidRequired": "Proszę wyszukać i zweryfikować swoje ORCID iD.",
+    "errorNetwork": "Błąd sieci. Spróbuj ponownie.",
+    "viewGroupsBtn": "Zobacz grupy badawcze →",
+    "activeMembersPrefix": "Obecnie",
+    "activeMembersSuffix": "badaczy dołączyło do platformy",
+    "memberText": "Jesteś członkiem #{n} platformy!",
+    "backBtn": "Back",
+    "gateSignInTitle": "Already a member?",
+    "gateSignInDesc": "Sign in to your account",
+    "gateSignUpTitle": "New here?",
+    "gateSignUpDesc": "Register with your ORCID iD",
+    "signInTitle": "Sign",
+    "signInTitleHighlight": "In",
+    "signInSubtitle": "Enter your ORCID iD to access your account",
+    "signInVerifyBtn": "Sign In",
+    "signInVerifying": "Verifying...",
+    "signInNotFound": "No registration found with this ORCID. Please sign up first.",
+    "alreadyLoggedInTitle": "Welcome back!",
+    "alreadyLoggedInDesc": "You are signed in. Visit your research group.",
+    "signOutLink": "Sign out",
+    "myGroupBtn": "My Group",
+    "signUpLink": "Sign up",
+    "signInMethod": "Choose sign-in method",
+    "signInOrcidCard": "ORCID iD",
+    "signInOrcidCardDesc": "Sign in as a researcher",
+    "signInGoogleCard": "Google",
+    "signInGoogleCardDesc": "Sign in as a supporter",
+    "googleEmailInput": "Google Email",
+    "googleEmailInputPlaceholder": "email@gmail.com",
+    "googleSignInBtn": "Sign In",
+    "googleNotFound": "No registration found with this email. Please sign up first.",
+    "roleResearcher": "Researcher",
+    "roleSupporter": "Supporter",
+    "supporterNote": "Supporters cannot join groups as researchers, but can support research activities.",
+    "alreadyLoggedInSupporterTitle": "Supporter account",
+    "alreadyLoggedInSupporterDesc": "You are signed in via Google. You can follow and support research groups.",
+    "regTypeSupporterTitle": "Supporter",
+    "regTypeSupporterDesc": "Email registration — follow and support research",
+    "supporterNameLabel": "Full Name",
+    "supporterNamePlaceholder": "Enter your name",
+    "supporterSubmitBtn": "Register",
+    "supporterSuccessTitle": "Welcome!",
+    "supporterSuccessDesc": "You have registered as a supporter."
+  },
+  "groups": {
+    "label": "Grupy Badawcze",
+    "title": "Zespoły według",
+    "titleHighlight": "dziedziny",
+    "subtitle": "Badacze dołączający do platformy są automatycznie grupowani według obszaru badań.",
+    "totalLabel": "Łączna liczba zarejestrowanych badaczy",
+    "activeGroups": "Aktywne grupy",
+    "avgMembers": "Śr. członków/grupa",
+    "emptyTitle": "Nie utworzono jeszcze żadnych grup",
+    "emptyDesc": "Możesz być pierwszym badaczem!",
+    "emptyBtn": "Zarejestruj się",
+    "ctaDesc": "Nie jesteś jeszcze zarejestrowany?",
+    "ctaBtn": "Dołącz do Platformy",
+    "memberBtn": "Wyślij wiadomość",
+    "members": "badaczy",
+    "memberCount": "członków",
+    "identifyTitle": "Znajdź swoją grupę",
+    "identifyDesc": "Wprowadź swój ORCID iD, aby zobaczyć grupę, do której należysz",
+    "identifyBtn": "Szukaj",
+    "yourGroupTitle": "Twoja Grupa",
+    "notMemberError": "Nie znaleziono żadnego członka w żadnej grupie z tym ORCID.",
+    "logoutBtn": "Wyloguj",
+    "allGroupsTitle": "Wszystkie grupy"
+  },
+  "messages": {
+    "label": "Wiadomości",
+    "title": "Skrzynka",
+    "titleHighlight": "odbiorcza",
+    "subtitle": "Wpisz swój ORCID iD, aby przeczytać wiadomości wysłane do Ciebie.",
+    "orcidLabel": "ORCID iD",
+    "checkBtn": "Sprawdź",
+    "noMessages": "Brak wiadomości",
+    "noMessagesDesc": "Nikt jeszcze nie wysłał Ci wiadomości.",
+    "found": "znaleziono wiadomości",
+    "sendTitle": "Wyślij wiadomość",
+    "senderName": "Twoje imię",
+    "senderOrcid": "Twój ORCID iD",
+    "messageText": "Twoja wiadomość",
+    "sendBtn": "Wyślij Wiadomość",
+    "sending": "Wysyłanie...",
+    "sentTitle": "Wiadomość wysłana!",
+    "sentDesc": "otrzyma powiadomienie email.",
+    "closeBtn": "Zamknij",
+    "networkError": "Błąd sieci.",
+    "generalError": "Wystąpił błąd."
+  }
+}

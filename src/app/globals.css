@@ -1,0 +1,192 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* ── CSS Custom Properties ─────────────────────────────────── */
+:root {
+  /* Dark mode defaults */
+  --bg:           #0c0c12;
+  --bg-2:         #12121a;
+  --fg:           #f0f0ff;
+  --fg-muted:     rgba(240, 240, 255, 0.45);
+  --fg-dim:       rgba(240, 240, 255, 0.25);
+  --card-bg:      rgba(20, 20, 32, 0.8);
+  --card-border:  rgba(255, 255, 255, 0.06);
+  --card-hover-bg:     rgba(25, 25, 40, 0.9);
+  --card-hover-border: rgba(108, 71, 255, 0.35);
+  --nav-bg:       rgba(12, 12, 18, 0.9);
+  --nav-border:   rgba(255, 255, 255, 0.06);
+  --divider:      rgba(255, 255, 255, 0.06);
+  --input-bg:     #0c0c12;
+  --input-border: rgba(255, 255, 255, 0.08);
+  --input-border-focus: rgba(108, 71, 255, 0.6);
+  --icon-box-bg:  rgba(108, 71, 255, 0.15);
+  --icon-box-border: rgba(108, 71, 255, 0.3);
+  --scroll-thumb: rgba(108, 71, 255, 0.5);
+}
+
+
+/* ── Base ───────────────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: 'Inter', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+.font-display { font-family: 'Space Grotesk', system-ui, sans-serif; }
+
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--scroll-thumb); border-radius: 99px; }
+::selection { background: rgba(108, 71, 255, 0.3); color: #fff; }
+*:focus-visible { outline: 2px solid rgba(108, 71, 255, 0.7); outline-offset: 2px; border-radius: 4px; }
+
+/* ── Section label ──────────────────────────────────────────── */
+.section-line {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #6C47FF;
+}
+.section-line::before {
+  content: '';
+  display: block;
+  width: 24px;
+  height: 1.5px;
+  background: #6C47FF;
+  border-radius: 99px;
+}
+
+/* ── Purple gradient text ───────────────────────────────────── */
+.text-purple-grad {
+  background: linear-gradient(135deg, #8B6FFF 0%, #6C47FF 60%, #4C27EF 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ── Card ───────────────────────────────────────────────────── */
+.card-dark {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  backdrop-filter: blur(12px);
+  transition: background 0.25s ease, border-color 0.25s ease;
+}
+.card-dark-hover {
+  transition: all 0.22s ease;
+}
+.card-dark-hover:hover {
+  border-color: var(--card-hover-border);
+  background: var(--card-hover-bg);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 32px rgba(108, 71, 255, 0.1);
+}
+
+
+/* ── Icon box ───────────────────────────────────────────────── */
+.icon-box {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: var(--icon-box-bg);
+  border: 1px solid var(--icon-box-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.25s ease, border-color 0.25s ease;
+}
+
+/* ── Divider ────────────────────────────────────────────────── */
+.theme-divider {
+  border-color: var(--divider);
+  transition: border-color 0.25s ease;
+}
+
+/* ── Page transition ────────────────────────────────────────── */
+@keyframes pageEnter {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0);    }
+}
+.page-enter {
+  animation: pageEnter 0.45s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* ── Scroll reveal ──────────────────────────────────────────── */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+.reveal.in-view {
+  opacity: 1;
+  transform: translateY(0);
+}
+/* Delay variants for stagger */
+.reveal-d1 { transition-delay: 0.08s; }
+.reveal-d2 { transition-delay: 0.16s; }
+.reveal-d3 { transition-delay: 0.24s; }
+.reveal-d4 { transition-delay: 0.32s; }
+.reveal-d5 { transition-delay: 0.40s; }
+.reveal-d6 { transition-delay: 0.48s; }
+
+/* ── Text animations ────────────────────────────────────────── */
+@keyframes textReveal {
+  from { transform: translateY(105%); opacity: 0; }
+  to   { transform: translateY(0);    opacity: 1; }
+}
+@keyframes fadeSlideUp {
+  from { transform: translateY(22px); opacity: 0; }
+  to   { transform: translateY(0);    opacity: 1; }
+}
+@keyframes fadeSlideLeft {
+  from { transform: translateX(-18px); opacity: 0; }
+  to   { transform: translateX(0);     opacity: 1; }
+}
+@keyframes fadeInAnim {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+.anim-init { opacity: 0; }
+
+.anim-label {
+  animation: fadeSlideLeft 0.6s cubic-bezier(0.16,1,0.3,1) forwards;
+}
+.anim-line-1 {
+  animation: textReveal 0.75s cubic-bezier(0.16,1,0.3,1) forwards;
+  animation-delay: 0.25s;
+}
+.anim-line-2 {
+  animation: textReveal 0.75s cubic-bezier(0.16,1,0.3,1) forwards;
+  animation-delay: 0.45s;
+}
+.anim-line-3 {
+  animation: textReveal 0.75s cubic-bezier(0.16,1,0.3,1) forwards;
+  animation-delay: 0.65s;
+}
+.anim-subtitle {
+  animation: fadeSlideUp 0.7s ease forwards;
+  animation-delay: 0.95s;
+}
+.anim-cta {
+  animation: fadeSlideUp 0.7s ease forwards;
+  animation-delay: 1.15s;
+}
+
+/* ── Utility ────────────────────────────────────────────────── */
+.line-clamp-2 { overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+.line-clamp-3 { overflow: hidden; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; }

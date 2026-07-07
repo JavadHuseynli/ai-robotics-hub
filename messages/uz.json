@@ -1,0 +1,529 @@
+{
+  "nav": {
+    "home": "Bosh sahifa",
+    "about": "Biz haqimizda",
+    "research": "Tadqiqot sohalari",
+    "solutions": "Qanday ishlaydi",
+    "groups": "Guruhlar",
+    "messages": "Xabarlar",
+    "contact": "Aloqa",
+    "join": "Platformaga qoʻshiling",
+    "tagline": "Xalqaro Tadqiqotchilar Guruhi"
+  },
+  "footer": {
+    "description": "Dunyo boʻylab tadqiqotchilarni birlashtiruvchi global ilmiy hamkorlik platformasi.",
+    "quote": "\"Birgalikda fikrlaylik, birgalikda tadqiq qilaylik, kelajakni birgalikda barpo etaylik.\"",
+    "rights": "Barcha huquqlar himoyalangan.",
+    "motto": "Fan chegara bilmaydi.",
+    "platform": "Platforma",
+    "joinUs": "Qoʻshiling",
+    "links": {
+      "home": "Bosh sahifa",
+      "about": "Biz haqimizda",
+      "research": "Tadqiqot sohalari",
+      "solutions": "Qanday ishlaydi",
+      "join": "Platformaga qoʻshiling",
+      "mission": "Bizning missiyamiz",
+      "vision": "Bizning vizyonimiz",
+      "values": "Bizning qadriyatlarimiz"
+    }
+  },
+  "hero": {
+    "label": "Global Ilmiy Hamkorlik Platformasi",
+    "line1": "TADQIQ ET.",
+    "line2": "HAMKORLIK QIL.",
+    "line3": "YARAT.",
+    "description": "<strong>Xalqaro Qahramonlar Tadqiqotchilar Guruhi</strong> — dunyo boʻylab tadqiqotchilarni birlashtiruvchi global ilmiy hamkorlik platformasi. Birgalikda ilmiy maqolalar yozing, xalqaro loyihalar ishlab chiqing va global ilmiy muammolarga umumiy yechimlar toping.",
+    "joinBtn": "Platformaga qoʻshiling",
+    "missionBtn": "Missiyamizni oʻrganing",
+    "researchBtn": "Tadqiqot sohalari"
+  },
+  "stats": {
+    "researchers": "Tadqiqotchi",
+    "countries": "Davlat",
+    "fields": "Ilmiy soha",
+    "projects": "Birgalikdagi loyiha"
+  },
+  "whatwedo": {
+    "label": "Asosiy yoʻnalishlar",
+    "title": "Platformaning asosiy",
+    "titleHighlight": "faoliyat sohalari",
+    "subtitle": "Tadqiqotchilarni birlashtiruvchi, bilim almashishni osonlashtiruvchi va xalqaro akademik hamkorlikni mustahkamlovchi olti asosiy yoʻnalish.",
+    "services": [
+      {
+        "title": "Birgalikdagi tadqiqot",
+        "desc": "Turli davlatlardan tadqiqotchilar umumiy mavzular boʻyicha birgalikda ishlaydi, gʻoyalar almashadi va kuchli ilmiy natijalar qoʻlga kiritadi."
+      },
+      {
+        "title": "Ilmiy maqola yozish",
+        "desc": "Xalqaro ilmiy maqolalar jamoa boʻlib tayyorlanadi; tuzilishi, metodologiyasi va natijalari akademik standartlarga mos keladi."
+      },
+      {
+        "title": "Global tarmoq",
+        "desc": "Tadqiqotchilar turli davlatlardagi akademiklar bilan aloqa oʻrnatadi va xalqaro ilmiy hamkorlik imkoniyatlarini qoʻlga kiritadi."
+      },
+      {
+        "title": "Yosh tadqiqotchilar",
+        "desc": "Yangi boshlagan tadqiqotchilar uchun mentorlik, yoʻnaltiruv va akademik rivojlanish imkoniyatlari yaratiladi."
+      },
+      {
+        "title": "Bilim almashuv",
+        "desc": "Aʼzolar akademik bilimlarini, tadqiqot usullarini, yozuv tajribalarini va soha boʻyicha yondashuvlarini ulashadi."
+      },
+      {
+        "title": "Loyiha rivojlantirish",
+        "desc": "Turli ilmiy sohalarda yangi tadqiqot loyihalari shakllantiriladi va konferensiyalar hamda xalqaro jurnallarga taqdim etiladi."
+      }
+    ]
+  },
+  "process": {
+    "label": "Platforma qanday ishlaydi",
+    "title": "Qoʻshiling.",
+    "titleHighlight": "Tadqiq eting.",
+    "titleEnd": "Yarating.",
+    "subtitle": "Toʻrt oddiy qadamda xalqaro ilmiy hamkorlikning bir qismiga aylaning.",
+    "joinBtn": "Ilmiy hamkorlikka qoʻshiling",
+    "steps": [
+      {
+        "title": "Guruhga qoʻshiling",
+        "desc": "Tadqiqot sohangi, qiziqishlaringizni va akademik maqsadlaringizni taqdim etib, platformaga onlayn qoʻshiling."
+      },
+      {
+        "title": "Jamoa tuzing",
+        "desc": "Guruhlar tadqiqot mavzulariga koʻra tashkil etiladi. Har bir jamoa muayyan ilmiy yoʻnalishda ishlaydi."
+      },
+      {
+        "title": "Tadqiq et va yoz",
+        "desc": "Tadqiqotchilar maʼlumot toʻplaydi, tahlil qiladi, maqola yozadi va natijalarni akademik formatga moslaydi."
+      },
+      {
+        "title": "Natijalarni taqdim eting",
+        "desc": "Tayyor ilmiy ishlar xalqaro konferensiyalar, jurnallar va akademik platformalarga taqdim etilishi mumkin."
+      }
+    ]
+  },
+  "about": {
+    "label": "Biz haqimizda",
+    "title": "Fan",
+    "titleHighlight": "chegara bilmaydi",
+    "desc1": "Xalqaro Qahramonlar Tadqiqotchilar Guruhi — dunyo boʻylab tadqiqotchilar, olimlar, akademiklar, talabalar va yosh tadqiqotchilarni birlashtiruvchi ilmiy hamkorlik platformasi.",
+    "desc2": "Platformaning asosiy maqsadi ilmiy tadqiqotlarni yanada qulay, tizimli va xalqaro miqyosda olib borishga sharoit yaratishdir.",
+    "missionTitle": "Bizning missiyamiz",
+    "missionDesc": "Missiyamiz — tadqiqotchilarning bilimi, tajribasi va gʻoyalarini birlashtirib, global ilmiy muammolarga umumiy yechimlar topishdir.",
+    "visionTitle": "Bizning vizyonimiz",
+    "visionDesc": "Vizyonimiz — dunyo boʻylab tadqiqotchilar orasida kuchli, barqaror va samarali ilmiy hamkorlik tarmogʻini barpo etishdir.",
+    "valuesTitle": "Bizning qadriyatlarimiz",
+    "outcomesTitle": "Kutilayotgan natijalar",
+    "ctaTitle": "Global ilmiy hamjamiyatning bir qismiga aylaning",
+    "ctaDesc": "Tadqiqot sohangi ulashing, jamoa tuzing va xalqaro ilmiy hamkorlikka qoʻshiling.",
+    "ctaBtn": "Ariza bering",
+    "values": [
+      {
+        "title": "Hamkorlik",
+        "desc": "Biz ilmiy muvaffaqiyat hamkorlikdan boshlanadi, deb ishonамиз. Katta natijalar umumiy maqsadlar orqali qoʻlga kiritiladi."
+      },
+      {
+        "title": "Shaffoflik",
+        "desc": "Ochiq muloqot va toʻgʻri mehnat taqsimoti tadqiqot jarayonida muhim rol oʻynaydi."
+      },
+      {
+        "title": "Sifat",
+        "desc": "Har bir ilmiy ish akademik standartlarga mos, sifatli va maqsadli tayyorlanishi kerak."
+      },
+      {
+        "title": "Innovatsiya",
+        "desc": "Yangi gʻoyalar, yangi yondashuvlar va zamonaviy tadqiqot usullari platformamizning asosiy tamoyillaridan biridir."
+      },
+      {
+        "title": "Xalqaro nuqtai nazar",
+        "desc": "Fan chegara bilmaydi. Shuning uchun platformamiz global tafakkur va xalqaro hamkorlik asosiga qurilgan."
+      },
+      {
+        "title": "Barqarorlik",
+        "desc": "Biz oʻrnatgan ilmiy aloqalar va qoʻlga kiritgan natijalar kelajakka yoʻnaltirilgan, barqaror bilim ekotizimi yaratadi."
+      }
+    ],
+    "outcomes": [
+      "Xalqaro ilmiy hamkorlikni mustahkamlash",
+      "Turli davlatlardan tadqiqotchilar orasida aloqalar oʻrnatish",
+      "Yuqori sifatli ilmiy maqolalar tayyorlash",
+      "Yangi tadqiqot loyihalari yaratish",
+      "Yosh tadqiqotchilarning akademik rivojlanishini qoʻllab-quvvatlash",
+      "Ilmiy bilim va tajribani ulashish",
+      "Global muammolarga umumiy yechimlar izlash",
+      "Faolroq va samaraliroq akademik hamjamiyat shakllantirish"
+    ]
+  },
+  "strategy": {
+    "label": "Strategiyamiz",
+    "title": "Rivojlanish",
+    "titleHighlight": "yo'l xaritamiz",
+    "subtitle": "IHRG ning qisqa, o'rta va uzoq muddatli maqsadlari — ilmiy hamkorlikni bosqichma-bosqich qurish rejasi.",
+    "phases": [
+      {
+        "num": "01",
+        "tag": "Qisqa muddatli",
+        "title": "Jamiyat Qurish",
+        "desc": "Dunyo bo'ylab tadqiqotchilarni platformaga jalb qilish va tadqiqot sohalari bo'yicha birinchi guruhlarni shakllantirish.",
+        "items": [
+          "100+ tadqiqotchi ro'yxatdan o'tishi",
+          "12 soha bo'yicha guruhlar",
+          "Xalqaro a'zolar tarmog'i",
+          "Birinchi tanishuv uchrashuvlari"
+        ]
+      },
+      {
+        "num": "02",
+        "tag": "O'rta muddatli",
+        "title": "Birgalikda Tadqiqot",
+        "desc": "Jamoalar faol tadqiqotlarni boshlaydi, ilmiy maqolalar tayyorlanadi, konferentsiyalarda ishtirok etiladi.",
+        "items": [
+          "Birinchi birgalikda maqolalar",
+          "Konferentsiya taqdimotlari",
+          "Peer-review jarayoni",
+          "Jurnal nashrlari"
+        ]
+      },
+      {
+        "num": "03",
+        "tag": "Uzoq muddatli",
+        "title": "Global Ta'sir",
+        "desc": "IHRG xalqaro akademik platformaga aylanadi — doimiy hamkorliklar, grant loyihalar, akademik seminarlar.",
+        "items": [
+          "Xalqaro tan olinish",
+          "Grant loyihalari",
+          "Akademik hamkorliklar",
+          "Barqaror bilim ekotizimi"
+        ]
+      }
+    ],
+    "ctaText": "Bu strategiyaning bir qismi bo'ling",
+    "ctaBtn": "Platformaga Qo'shiling"
+  },
+  "research": {
+    "label": "Tadqiqot sohalari",
+    "title": "Birgalikda oʻrganishimiz mumkin boʻlgan",
+    "titleHighlight": "ilmiy sohalar",
+    "subtitle": "IHRG platformasi turli akademik sohalarni qamrab oladi. Quyidagi yoʻnalishlardan birini tanlash orqali global jamoaning bir qismiga aylanishingiz mumkin.",
+    "ctaTitle": "Sohanizni tanlang",
+    "ctaDesc": "Roʻyxatdan oʻtishda qaysi ilmiy yoʻnalishda tadqiqot olib borishni xohlayotganingizni bildiring.",
+    "ctaBtn": "Roʻyxatdan oʻting",
+    "areas": [
+      {
+        "title": "Texnologiya va Sun'iy intellekt",
+        "desc": "AI, machine learning, chuqur oʻrganish va texnologik innovatsiyalar sohasida birgalikdagi tadqiqotlar."
+      },
+      {
+        "title": "Ma'lumotlar tahlili va Business Intelligence",
+        "desc": "Katta ma'lumotlar tahlili, vizualizatsiya va ma'lumotlarga asoslangan biznes qarorlari."
+      },
+      {
+        "title": "Kiberxavfsizlik",
+        "desc": "Raqamli xavfsizlik, shifrlash va kiberhujumlarning oldini olish."
+      },
+      {
+        "title": "Taʼlim va Pedagogika",
+        "desc": "Taʼlim usullari, raqamli oʻqitish va akademik rivojlanish boʻyicha tadqiqotlar."
+      },
+      {
+        "title": "Sog'liqni saqlash va Tibbiyot",
+        "desc": "Tibbiy tadqiqotlar, kasalliklarning oldini olish va sog'liqni saqlash tizimlarini tahlil qilish."
+      },
+      {
+        "title": "Ijtimoiy fanlar",
+        "desc": "Jamiyat, xulq-atvor, siyosat, madaniyat va ijtimoiy oʻzgarishlar boʻyicha tadqiqotlar."
+      },
+      {
+        "title": "Iqtisodiyot va Boshqaruv",
+        "desc": "Iqtisodiy rivojlanish, boshqaruv modellari, moliyaviy tahlil va siyosat tadqiqotlari."
+      },
+      {
+        "title": "Muhandislik",
+        "desc": "Muhandislik fanlarida muammolarni hal qilish, innovatsiyalar va amaliy tadqiqotlar."
+      },
+      {
+        "title": "Ekologiya va Atrof-muhit",
+        "desc": "Iqlim oʻzgarishi, ekotizimlarni saqlash va barqaror rivojlanish tadqiqotlari."
+      },
+      {
+        "title": "Gumanitar fanlar",
+        "desc": "Tarix, falsafa, adabiyot, tilshunoslik va madaniyat boʻyicha akademik tadqiqotlar."
+      },
+      {
+        "title": "Innovatsiya va Startaplar",
+        "desc": "Yangi biznes modellari, tadbirkorlik, texnologiya startaplari va innovatsiya ekotizimi."
+      },
+      {
+        "title": "Raqamli transformatsiya",
+        "desc": "Davlat va biznes sektorlarida raqamlashtirish jarayonlari va raqamli oʻzgarishlar tadqiqotlari."
+      }
+    ]
+  },
+  "solutions": {
+    "label": "Qanday ishlaydi",
+    "title": "Qadam-baqadam",
+    "titleHighlight": "tadqiqot jarayoni",
+    "subtitle": "Platformaning ishlash printsipi, har bir qadamning mazmuni va aʼzolar uchun afzalliklar.",
+    "benefitsTitle": "Aʼzolik afzalliklari",
+    "ctaTitle": "Tayyormisiz?",
+    "ctaDesc": "Xalqaro tadqiqot guruhiga qoʻshiling va akademik rivojlanishingizni tezlashtiring.",
+    "ctaBtn": "Hoziroq qoʻshiling",
+    "steps": [
+      {
+        "num": "01",
+        "title": "Tadqiqotchilar onlayn guruhga qoʻshiladi",
+        "desc": "Aʼzolar platformaga onlayn qoʻshiladi va tadqiqot sohalarini, qiziqishlarini va akademik maqsadlarini taqdim etadi.",
+        "features": [
+          "Tadqiqot sohasini belgilang",
+          "Akademik statusini koʻrsating",
+          "Qiziqishlaringizni ulashing",
+          "Profil yarating"
+        ]
+      },
+      {
+        "num": "02",
+        "title": "Sohalar boʻyicha jamoalar shakllanadi",
+        "desc": "Tadqiqot mavzulariga koʻra guruhlar tashkil etiladi. Har bir jamoa muayyan ilmiy yoʻnalishda ishlaydi.",
+        "features": [
+          "Mos jamoa toping",
+          "Turli davlatlardan aʼzolar",
+          "Soha boʻyicha ixtisoslashtirish",
+          "Faol guruhlar"
+        ]
+      },
+      {
+        "num": "03",
+        "title": "Mavzu va tadqiqot rejasi tayyorlanadi",
+        "desc": "Jamoa aʼzolari mavzu tanlaydi, maqsad belgilaydi, metodologiya qurib, mehnat taqsimoti oʻtkazadi.",
+        "features": [
+          "Birgalikda mavzu tanlash",
+          "Metodologiya qurish",
+          "Mehnat taqsimoti",
+          "Vaqt rejasi"
+        ]
+      },
+      {
+        "num": "04",
+        "title": "Maqola va loyiha ustida ishlanadi",
+        "desc": "Tadqiqotchilar maʼlumot toʻplaydi, tahlil qiladi, maqola yozadi va natijalarni akademik formatga moslaydi.",
+        "features": [
+          "Maʼlumot toʻplash",
+          "Birgalikda tahlil",
+          "Akademik yozuv",
+          "Peer review"
+        ]
+      },
+      {
+        "num": "05",
+        "title": "Natijalar xalqaro miqyosda taqdim etiladi",
+        "desc": "Tayyorlangan ilmiy ishlar xalqaro konferensiyalar, jurnallar va akademik platformalarga taqdim etilishi mumkin.",
+        "features": [
+          "Konferensiya taqdimotlari",
+          "Jurnal nashrlari",
+          "Akademik platformalar",
+          "Xalqaro tan olinish"
+        ]
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Xalqaro aloqalar",
+        "desc": "Turli davlatlardan tadqiqotchilar bilan tanishing, yangi ilmiy aloqalar oʻrnating."
+      },
+      {
+        "title": "Jamoa boʻlib ishlash",
+        "desc": "Tadqiqotchilar yakka emas, jamoa boʻlib ishlab, kuchliroq natijaga erishadilar."
+      },
+      {
+        "title": "Ilmiy yozuv mahorati",
+        "desc": "Maqola yozish, tuzilish qurish, akademik til ishlatish ko'nikmalari rivojlanadi."
+      },
+      {
+        "title": "Yangi loyihalarda ishtirok",
+        "desc": "Turli sohalardagi ilmiy loyihalarga qoʻshiling, yangi tashabbuslar yarating."
+      },
+      {
+        "title": "Akademik rivojlanish",
+        "desc": "Platforma yosh tadqiqotchilarga akademik dunyoga osonroq kirish imkonini beradi."
+      },
+      {
+        "title": "Global natija",
+        "desc": "Xalqaro miqyosda tan olingan akademik ishlar tayyorlang va ilmiy hamjamiyatda oʻz oʻrningizni egallang."
+      }
+    ]
+  },
+  "contact": {
+    "label": "Roʻyxatdan oʻtish",
+    "title": "Platformaga",
+    "titleHighlight": "qoʻshiling",
+    "subtitle": "ORCID iD-ingizni kiriting, profilingiz avtomatik toʻldirilsin, soʻng roʻyxatdan oʻtishni yakunlang.",
+    "orcidSection": "ORCID iD",
+    "orcidPlaceholder": "0000-0000-0000-0000",
+    "orcidBtn": "Qidirish",
+    "orcidSearching": "Qidirilmoqda...",
+    "orcidNotFound": "ORCID topilmadi. Ma'lumotlarni qoʻlda kiriting.",
+    "orcidFound": "ORCID profili topildi",
+    "nameLabel": "Ism va familiya",
+    "namePlaceholder": "Ism va familiyangizni kiriting",
+    "emailLabel": "Email",
+    "emailPlaceholder": "email@misol.com",
+    "countryLabel": "Davlat",
+    "countryPlaceholder": "Davlatni tanlang...",
+    "statusLabel": "Akademik maqom",
+    "statusOptions": [
+      "Talaba (Bakalavr)",
+      "Magistrant",
+      "Doktorant (PhD)",
+      "Post-doktorant",
+      "Professor / Oʻqituvchi",
+      "Mustaqil tadqiqotchi",
+      "Boshqa"
+    ],
+    "areaLabel": "Tadqiqot sohasi",
+    "areaOptions": [
+      "Texnologiya va AI",
+      "Maʼlumotlar tahlili",
+      "Kiberxavfsizlik",
+      "Taʼlim va Pedagogika",
+      "Sog'liqni saqlash va Tibbiyot",
+      "Ijtimoiy fanlar",
+      "Iqtisodiyot va Boshqaruv",
+      "Muhandislik",
+      "Ekologiya",
+      "Gumanitar fanlar",
+      "Innovatsiya va Startaplar",
+      "Raqamli transformatsiya",
+      "Boshqa"
+    ],
+    "messageLabel": "Qisqacha maʼlumot (ixtiyoriy)",
+    "messagePlaceholder": "Tadqiqot qiziqishlaringiz, kutganlaringiz...",
+    "submitBtn": "Roʻyxatdan oʻtishni yakunlang",
+    "submitting": "Yuborilmoqda...",
+    "successTitle": "Roʻyxatdan oʻtish yakunlandi!",
+    "successDesc": "Platformaga qoʻshilganingiz uchun rahmat. Tez orada aloqaga chiqamiz.",
+    "errorDuplicate": "Bu ORCID allaqachon roʻyxatdan oʻtgan.",
+    "errorEmailDuplicate": "Bu email allaqachon roʻyxatdan oʻtgan.",
+    "errorGeneral": "Xatolik yuz berdi. Qaytadan urinib koʻring.",
+    "requiredNote": "ORCID muvaffaqiyatli qidiruvdan soʻng roʻyxatdan oʻtish faollashadi.",
+    "bioLabel": "Bio",
+    "keywordsLabel": "Kalit soʻzlar",
+    "institutionLabel": "Muassasa",
+    "roleLabel": "Lavozim",
+    "orgLabel": "Tashkilot",
+    "whoCanJoinTitle": "Kim Qoʻshila Oladi?",
+    "whoCanJoin": [
+      "Tadqiqotchilar",
+      "Akademiklar",
+      "Universitet oʻqituvchilari",
+      "Magistr va doktorantlar",
+      "Bakalavriat talabalari",
+      "Yosh tadqiqotchilar",
+      "Mustaqil ilmiy tadqiqotchilar",
+      "Ilmiy maqola yozmoqchi boʻlganlar",
+      "Xalqaro hamkorlik izlayotgan mutaxassislar"
+    ],
+    "orcidExplainTitle": "ORCID iD nima?",
+    "orcidExplainDesc": "ORCID — tadqiqotchilarni xalqaro miqyosda identifikatsiya qiluvchi bepul noyob ID. Hisobingiz yoʻq boʻlsa",
+    "quote": "\"Birga oʻylaymiz, birga tadqiq qilamiz, birga kelajak yaratamiz.\"",
+    "regTypeTitle": "Roʻyxatdan oʻtish turini tanlang",
+    "regTypeResearcher": "Tadqiqotchi / Akademik",
+    "regTypeResearcherDesc": "ORCID iD bilan roʻyxatdan oʻting — tadqiqot guruhiga qabul qilinasiz",
+    "regTypeOther": "Boshqa",
+    "regTypeOtherDesc": "Faqat email — tadqiqot guruhlariga qoʻshilmaysiz",
+    "regTypeOtherNote": "Bu kategoriyada tadqiqot guruhlariga aʼzolik mavjud emas.",
+    "changeBtn": "Oʻzgartirish",
+    "requiredTag": "Majburiy",
+    "verifiedTag": "✓ Tasdiqlangan",
+    "selectPlaceholder": "Tanlang...",
+    "orcidFormatError": "Format notoʻgʻri — toʻgʻri format: 0000-0000-0000-0000",
+    "errorOrcidRequired": "Iltimos, ORCID iD-ni qidiring va tasdiqlang.",
+    "errorNetwork": "Tarmoq xatosi. Qayta urinib koʻring.",
+    "viewGroupsBtn": "Tadqiqot guruhlarini koʻring →",
+    "activeMembersPrefix": "Hozirda",
+    "activeMembersSuffix": "tadqiqotchi platformaga qoʻshildi",
+    "memberText": "Siz platformaning #{n}-aʼzosiSiz!",
+    "backBtn": "Back",
+    "gateSignInTitle": "Already a member?",
+    "gateSignInDesc": "Sign in to your account",
+    "gateSignUpTitle": "New here?",
+    "gateSignUpDesc": "Register with your ORCID iD",
+    "signInTitle": "Sign",
+    "signInTitleHighlight": "In",
+    "signInSubtitle": "Enter your ORCID iD to access your account",
+    "signInVerifyBtn": "Sign In",
+    "signInVerifying": "Verifying...",
+    "signInNotFound": "No registration found with this ORCID. Please sign up first.",
+    "alreadyLoggedInTitle": "Welcome back!",
+    "alreadyLoggedInDesc": "You are signed in. Visit your research group.",
+    "signOutLink": "Sign out",
+    "myGroupBtn": "My Group",
+    "signUpLink": "Sign up",
+    "signInMethod": "Choose sign-in method",
+    "signInOrcidCard": "ORCID iD",
+    "signInOrcidCardDesc": "Sign in as a researcher",
+    "signInGoogleCard": "Google",
+    "signInGoogleCardDesc": "Sign in as a supporter",
+    "googleEmailInput": "Google Email",
+    "googleEmailInputPlaceholder": "email@gmail.com",
+    "googleSignInBtn": "Sign In",
+    "googleNotFound": "No registration found with this email. Please sign up first.",
+    "roleResearcher": "Researcher",
+    "roleSupporter": "Supporter",
+    "supporterNote": "Supporters cannot join groups as researchers, but can support research activities.",
+    "alreadyLoggedInSupporterTitle": "Supporter account",
+    "alreadyLoggedInSupporterDesc": "You are signed in via Google. You can follow and support research groups.",
+    "regTypeSupporterTitle": "Supporter",
+    "regTypeSupporterDesc": "Email registration — follow and support research",
+    "supporterNameLabel": "Full Name",
+    "supporterNamePlaceholder": "Enter your name",
+    "supporterSubmitBtn": "Register",
+    "supporterSuccessTitle": "Welcome!",
+    "supporterSuccessDesc": "You have registered as a supporter."
+  },
+  "groups": {
+    "label": "Tadqiqot guruhlari",
+    "title": "Soha boʻyicha",
+    "titleHighlight": "jamoalar",
+    "subtitle": "Platformaga qoʻshilgan tadqiqotchilar tadqiqot sohalariga koʻra avtomatik guruhlarga boʻlinadi.",
+    "totalLabel": "Jami roʻyxatdan oʻtgan tadqiqotchilar",
+    "activeGroups": "Faol guruhlar",
+    "avgMembers": "Oʻrtacha aʼzo/guruh",
+    "emptyTitle": "Hali hech qanday guruh shakllanmagan",
+    "emptyDesc": "Birinchi tadqiqotchi siz boʻlishingiz mumkin!",
+    "emptyBtn": "Roʻyxatdan oʻting",
+    "ctaDesc": "Hali roʻyxatdan oʻtmadingizmi?",
+    "ctaBtn": "Platformaga qoʻshiling",
+    "memberBtn": "Xabar yuboring",
+    "members": "tadqiqotchi",
+    "memberCount": "aʼzo",
+    "identifyTitle": "Guruhingizni toping",
+    "identifyDesc": "ORCID iD-ni kiriting va tegishli guruhingizni koʻring",
+    "identifyBtn": "Topish",
+    "yourGroupTitle": "Sizning Guruhingiz",
+    "notMemberError": "Bu ORCID bilan hech qanday guruhda aʼzo topilmadi.",
+    "logoutBtn": "Chiqish",
+    "allGroupsTitle": "Barcha guruhlar"
+  },
+  "messages": {
+    "label": "Xabarlar",
+    "title": "Kiruvchi",
+    "titleHighlight": "quti",
+    "subtitle": "Sizga yuborilgan xabarlarni oʻqish uchun ORCID iD-ingizni kiriting.",
+    "orcidLabel": "ORCID iD",
+    "checkBtn": "Tekshirish",
+    "noMessages": "Xabar yoʻq",
+    "noMessagesDesc": "Hali hech kim sizga xabar yubormagan.",
+    "found": "xabar topildi",
+    "sendTitle": "Xabar yuborish",
+    "senderName": "Ismingiz",
+    "senderOrcid": "ORCID iD-ingiz",
+    "messageText": "Xabaringiz",
+    "sendBtn": "Xabar yuborish",
+    "sending": "Yuborilmoqda...",
+    "sentTitle": "Xabar yuborildi!",
+    "sentDesc": "email bildirishnomasi oladi.",
+    "closeBtn": "Yopish",
+    "networkError": "Tarmoq xatosi.",
+    "generalError": "Xatolik yuz berdi."
+  }
+}

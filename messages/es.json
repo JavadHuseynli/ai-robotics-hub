@@ -1,0 +1,529 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "about": "Acerca de",
+    "research": "Áreas de Investigación",
+    "solutions": "Cómo Funciona",
+    "groups": "Grupos",
+    "messages": "Mensajes",
+    "contact": "Contacto",
+    "join": "Unirse a la Plataforma",
+    "tagline": "Grupo Internacional de Investigadores"
+  },
+  "footer": {
+    "description": "Una plataforma de colaboración científica global que conecta investigadores de todo el mundo.",
+    "quote": "\"Pensemos juntos, investiguemos juntos, construyamos el futuro juntos.\"",
+    "rights": "Todos los derechos reservados.",
+    "motto": "La ciencia no conoce fronteras.",
+    "platform": "Plataforma",
+    "joinUs": "Únete",
+    "links": {
+      "home": "Inicio",
+      "about": "Acerca de",
+      "research": "Áreas de Investigación",
+      "solutions": "Cómo Funciona",
+      "join": "Unirse a la Plataforma",
+      "mission": "Nuestra Misión",
+      "vision": "Nuestra Visión",
+      "values": "Nuestros Valores"
+    }
+  },
+  "hero": {
+    "label": "Plataforma Global de Colaboración Científica",
+    "line1": "INVESTIGA.",
+    "line2": "COLABORA.",
+    "line3": "CREA.",
+    "description": "<strong>International Hero Researchers Group</strong> — una plataforma de colaboración científica global que reúne a investigadores de todo el mundo. Escribe artículos científicos conjuntos, desarrolla proyectos internacionales y encuentra soluciones colectivas a los problemas científicos globales.",
+    "joinBtn": "Unirse a la Plataforma",
+    "missionBtn": "Explorar Nuestra Misión",
+    "researchBtn": "Áreas de Investigación"
+  },
+  "stats": {
+    "researchers": "Investigadores",
+    "countries": "Países",
+    "fields": "Campos Científicos",
+    "projects": "Proyectos Conjuntos"
+  },
+  "whatwedo": {
+    "label": "Direcciones Principales",
+    "title": "Las principales",
+    "titleHighlight": "áreas de actividad de la plataforma",
+    "subtitle": "Seis direcciones clave que reúnen a investigadores, facilitan el intercambio de conocimientos y fortalecen la colaboración académica internacional.",
+    "services": [
+      {
+        "title": "Investigación Conjunta",
+        "desc": "Investigadores de diferentes países trabajan juntos en temas comunes, comparten ideas y obtienen resultados científicos sólidos."
+      },
+      {
+        "title": "Redacción de Artículos Científicos",
+        "desc": "Los artículos científicos internacionales se preparan en equipo, con estructura, metodología y resultados conformes a los estándares académicos."
+      },
+      {
+        "title": "Red Global",
+        "desc": "Los investigadores se conectan con académicos de diferentes países y obtienen oportunidades continuas de colaboración científica internacional."
+      },
+      {
+        "title": "Jóvenes Investigadores",
+        "desc": "Se crean oportunidades de mentoría, orientación y desarrollo académico para investigadores principiantes."
+      },
+      {
+        "title": "Intercambio de Conocimientos",
+        "desc": "Los miembros comparten conocimientos académicos, métodos de investigación, experiencias de escritura y enfoques específicos del campo."
+      },
+      {
+        "title": "Desarrollo de Proyectos",
+        "desc": "Se forman nuevos proyectos de investigación en diversos campos científicos y se presentan a conferencias y revistas internacionales."
+      }
+    ]
+  },
+  "process": {
+    "label": "Cómo Funciona la Plataforma",
+    "title": "Únete.",
+    "titleHighlight": "Investiga.",
+    "titleEnd": "Crea.",
+    "subtitle": "Conviértete en parte de la colaboración científica internacional en cuatro sencillos pasos.",
+    "joinBtn": "Unirse a la Colaboración Científica",
+    "steps": [
+      {
+        "title": "Únete a un Grupo",
+        "desc": "Presenta tu área de investigación, intereses y objetivos académicos para unirte a la plataforma en línea."
+      },
+      {
+        "title": "Construye un Equipo",
+        "desc": "Los grupos se forman según los temas de investigación. Cada equipo trabaja en una dirección científica específica."
+      },
+      {
+        "title": "Investiga & Escribe",
+        "desc": "Los investigadores recopilan datos, analizan, escriben artículos y adaptan los resultados al formato académico."
+      },
+      {
+        "title": "Presenta Resultados",
+        "desc": "Los trabajos científicos completados pueden presentarse en conferencias internacionales, revistas y plataformas académicas."
+      }
+    ]
+  },
+  "about": {
+    "label": "Acerca de",
+    "title": "La ciencia",
+    "titleHighlight": "no conoce fronteras",
+    "desc1": "El International Hero Researchers Group es una plataforma de colaboración científica que reúne a investigadores, científicos, académicos, estudiantes e investigadores jóvenes de todo el mundo.",
+    "desc2": "El objetivo principal de la plataforma es crear condiciones para realizar investigaciones científicas de manera más accesible, sistemática e internacional.",
+    "missionTitle": "Nuestra Misión",
+    "missionDesc": "Nuestra misión es reunir los conocimientos, la experiencia y las ideas de los investigadores para encontrar soluciones colectivas a los problemas científicos globales.",
+    "visionTitle": "Nuestra Visión",
+    "visionDesc": "Nuestra visión es construir una red sólida, sostenible y productiva de colaboración científica entre investigadores de todo el mundo.",
+    "valuesTitle": "Nuestros Valores",
+    "outcomesTitle": "Resultados Esperados",
+    "ctaTitle": "Sé parte de la comunidad científica global",
+    "ctaDesc": "Comparte tu campo de investigación, construye un equipo y únete a la colaboración científica internacional.",
+    "ctaBtn": "Postularme Ahora",
+    "values": [
+      {
+        "title": "Colaboración",
+        "desc": "Creemos que el éxito científico comienza con la colaboración. Los grandes resultados surgen a través de objetivos compartidos."
+      },
+      {
+        "title": "Transparencia",
+        "desc": "La comunicación abierta y la distribución adecuada del trabajo juegan un papel importante en el proceso de investigación."
+      },
+      {
+        "title": "Calidad",
+        "desc": "Cada trabajo científico debe prepararse con calidad y propósito, en línea con los estándares académicos."
+      },
+      {
+        "title": "Innovación",
+        "desc": "Las nuevas ideas, nuevos enfoques y métodos de investigación modernos son uno de los principios fundamentales de nuestra plataforma."
+      },
+      {
+        "title": "Perspectiva Internacional",
+        "desc": "La ciencia no conoce fronteras. Por eso nuestra plataforma está construida sobre el pensamiento global y la colaboración internacional."
+      },
+      {
+        "title": "Sostenibilidad",
+        "desc": "Los lazos científicos que construimos y los resultados que logramos crean un ecosistema de conocimiento sostenible y orientado al futuro."
+      }
+    ],
+    "outcomes": [
+      "Fortalecimiento de la colaboración científica internacional",
+      "Construcción de conexiones entre investigadores de diferentes países",
+      "Preparación de artículos científicos de alta calidad",
+      "Generación de nuevos proyectos de investigación",
+      "Apoyo al desarrollo académico de los jóvenes investigadores",
+      "Compartir conocimientos y experiencias científicas",
+      "Búsqueda de soluciones colectivas a los problemas globales",
+      "Formación de una comunidad académica más activa y productiva"
+    ]
+  },
+  "strategy": {
+    "label": "Nuestra Estrategia",
+    "title": "Nuestra",
+    "titleHighlight": "hoja de ruta",
+    "subtitle": "Los objetivos a corto, medio y largo plazo de IHRG — un plan paso a paso para construir la colaboración científica.",
+    "phases": [
+      {
+        "num": "01",
+        "tag": "Corto plazo",
+        "title": "Construcción de comunidad",
+        "desc": "Atraer investigadores de todo el mundo y formar los primeros grupos por área de investigación.",
+        "items": [
+          "100+ investigadores registrados",
+          "Grupos en 12 campos",
+          "Red internacional de miembros",
+          "Primeras reuniones de presentación"
+        ]
+      },
+      {
+        "num": "02",
+        "tag": "Medio plazo",
+        "title": "Investigación Conjunta",
+        "desc": "Los equipos inician investigaciones activas, se preparan artículos científicos y se participa en conferencias.",
+        "items": [
+          "Primeros artículos conjuntos",
+          "Presentaciones en conferencias",
+          "Proceso de peer-review",
+          "Publicaciones en revistas"
+        ]
+      },
+      {
+        "num": "03",
+        "tag": "Largo plazo",
+        "title": "Impacto Global",
+        "desc": "IHRG se convierte en una plataforma académica internacional — asociaciones duraderas, proyectos de financiación, seminarios.",
+        "items": [
+          "Reconocimiento internacional",
+          "Proyectos de financiación",
+          "Asociaciones académicas",
+          "Ecosistema de conocimiento sostenible"
+        ]
+      }
+    ],
+    "ctaText": "Sé parte de esta estrategia",
+    "ctaBtn": "Únete a la Plataforma"
+  },
+  "research": {
+    "label": "Áreas de Investigación",
+    "title": "Campos científicos que podemos",
+    "titleHighlight": "explorar juntos",
+    "subtitle": "La plataforma IHRG cubre diversos campos académicos. Puedes formar parte del equipo global eligiendo una de las siguientes direcciones.",
+    "ctaTitle": "Elige tu campo",
+    "ctaDesc": "Indica la dirección científica en la que deseas investigar durante el registro.",
+    "ctaBtn": "Registrarse",
+    "areas": [
+      {
+        "title": "Tecnología e Inteligencia Artificial",
+        "desc": "Investigación conjunta en IA, aprendizaje automático, aprendizaje profundo e innovación tecnológica."
+      },
+      {
+        "title": "Análisis de Datos e Inteligencia Empresarial",
+        "desc": "Análisis de big data, visualización y toma de decisiones empresariales basada en datos."
+      },
+      {
+        "title": "Ciberseguridad",
+        "desc": "Seguridad digital, cifrado y prevención de ciberataques."
+      },
+      {
+        "title": "Educación y Pedagogía",
+        "desc": "Investigación sobre métodos educativos, aprendizaje digital y desarrollo académico."
+      },
+      {
+        "title": "Salud y Ciencias Médicas",
+        "desc": "Investigación médica, prevención de enfermedades y análisis de sistemas de salud."
+      },
+      {
+        "title": "Ciencias Sociales",
+        "desc": "Investigación sobre sociedad, comportamiento, política, cultura y cambio social."
+      },
+      {
+        "title": "Economía y Gestión",
+        "desc": "Desarrollo económico, modelos de gestión, análisis financiero e investigación política."
+      },
+      {
+        "title": "Ingeniería",
+        "desc": "Resolución de problemas, innovación e investigación práctica en disciplinas de ingeniería."
+      },
+      {
+        "title": "Ecología y Medio Ambiente",
+        "desc": "Cambio climático, conservación de ecosistemas e investigación sobre desarrollo sostenible."
+      },
+      {
+        "title": "Humanidades",
+        "desc": "Investigación académica en historia, filosofía, literatura, lingüística y cultura."
+      },
+      {
+        "title": "Innovación y Startups",
+        "desc": "Nuevos modelos de negocio, emprendimiento, startups tecnológicas y ecosistemas de innovación."
+      },
+      {
+        "title": "Transformación Digital",
+        "desc": "Investigación sobre procesos de digitalización y cambio digital en los sectores público y privado."
+      }
+    ]
+  },
+  "solutions": {
+    "label": "Cómo Funciona",
+    "title": "Proceso de investigación",
+    "titleHighlight": "paso a paso",
+    "subtitle": "El principio de funcionamiento de la plataforma, el contenido de cada paso y los beneficios para los miembros.",
+    "benefitsTitle": "Beneficios de la Membresía",
+    "ctaTitle": "¿Listos?",
+    "ctaDesc": "Únete al grupo de investigación internacional y acelera tu desarrollo académico.",
+    "ctaBtn": "Unirse Ahora",
+    "steps": [
+      {
+        "num": "01",
+        "title": "Los Investigadores se Unen al Grupo en Línea",
+        "desc": "Los miembros se unen a la plataforma en línea y presentan sus áreas de investigación, intereses y objetivos académicos.",
+        "features": [
+          "Nota tu área de investigación",
+          "Muestra tu estatus académico",
+          "Comparte tus intereses",
+          "Crea un perfil"
+        ]
+      },
+      {
+        "num": "02",
+        "title": "Los Equipos se Forman por Campo",
+        "desc": "Los grupos se crean según los temas de investigación. Cada equipo trabaja en una dirección científica específica.",
+        "features": [
+          "Encuentra un equipo adecuado",
+          "Miembros de diferentes países",
+          "Especialización por campo",
+          "Grupos activos"
+        ]
+      },
+      {
+        "num": "03",
+        "title": "Se Prepara el Plan de Investigación",
+        "desc": "Los miembros del equipo eligen un tema, definen objetivos, establecen metodología y dividen el trabajo.",
+        "features": [
+          "Selección conjunta del tema",
+          "Construcción de metodología",
+          "Distribución del trabajo",
+          "Cronograma"
+        ]
+      },
+      {
+        "num": "04",
+        "title": "Trabajo en el Artículo y Proyecto",
+        "desc": "Los investigadores recopilan datos, analizan, escriben artículos y adaptan los resultados al formato académico.",
+        "features": [
+          "Recopilación de datos",
+          "Análisis conjunto",
+          "Escritura académica",
+          "Revisión por pares"
+        ]
+      },
+      {
+        "num": "05",
+        "title": "Resultados Presentados Internacionalmente",
+        "desc": "Los trabajos científicos completados pueden presentarse en conferencias internacionales, revistas y plataformas académicas.",
+        "features": [
+          "Presentaciones en conferencias",
+          "Publicaciones en revistas",
+          "Plataformas académicas",
+          "Reconocimiento internacional"
+        ]
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Conexiones Internacionales",
+        "desc": "Conoce investigadores de diferentes países y construye nuevas relaciones científicas."
+      },
+      {
+        "title": "Trabajo en Equipo",
+        "desc": "Los investigadores trabajan no solos, sino en equipo, logrando resultados más fuertes."
+      },
+      {
+        "title": "Habilidades de Escritura Científica",
+        "desc": "Se desarrollan habilidades para escribir artículos, construir estructuras y usar el lenguaje académico."
+      },
+      {
+        "title": "Participación en Nuevos Proyectos",
+        "desc": "Únete a proyectos científicos en varios campos y crea nuevas iniciativas."
+      },
+      {
+        "title": "Desarrollo Académico",
+        "desc": "La plataforma ayuda a los jóvenes investigadores a ingresar más fácilmente al mundo académico."
+      },
+      {
+        "title": "Impacto Global",
+        "desc": "Prepara trabajos académicos reconocidos internacionalmente y establécete en la comunidad científica."
+      }
+    ]
+  },
+  "contact": {
+    "label": "Registro",
+    "title": "Únete a la",
+    "titleHighlight": "plataforma",
+    "subtitle": "Ingresa tu ORCID iD, deja que tu perfil se complete automáticamente, luego completa el registro.",
+    "orcidSection": "ORCID iD",
+    "orcidPlaceholder": "0000-0000-0000-0000",
+    "orcidBtn": "Buscar",
+    "orcidSearching": "Buscando...",
+    "orcidNotFound": "ORCID no encontrado. Ingresa tu información manualmente.",
+    "orcidFound": "Perfil ORCID encontrado",
+    "nameLabel": "Nombre y Apellido",
+    "namePlaceholder": "Ingresa tu nombre y apellido",
+    "emailLabel": "Correo electrónico",
+    "emailPlaceholder": "correo@ejemplo.com",
+    "countryLabel": "País",
+    "countryPlaceholder": "Selecciona un país...",
+    "statusLabel": "Estado Académico",
+    "statusOptions": [
+      "Estudiante (Grado)",
+      "Máster",
+      "Candidato PhD",
+      "Post-doctoral",
+      "Profesor / Docente",
+      "Investigador Independiente",
+      "Otro"
+    ],
+    "areaLabel": "Área de Investigación",
+    "areaOptions": [
+      "Tecnología e IA",
+      "Análisis de Datos",
+      "Ciberseguridad",
+      "Educación y Pedagogía",
+      "Salud y Medicina",
+      "Ciencias Sociales",
+      "Economía y Gestión",
+      "Ingeniería",
+      "Ecología",
+      "Humanidades",
+      "Innovación y Startups",
+      "Transformación Digital",
+      "Otro"
+    ],
+    "messageLabel": "Nota Breve (opcional)",
+    "messagePlaceholder": "Tus intereses de investigación, expectativas...",
+    "submitBtn": "Completar Registro",
+    "submitting": "Enviando...",
+    "successTitle": "¡Registro Completado!",
+    "successDesc": "Gracias por unirte a la plataforma. Nos pondremos en contacto pronto.",
+    "errorDuplicate": "Este ORCID ya está registrado.",
+    "errorEmailDuplicate": "Este correo ya está registrado.",
+    "errorGeneral": "Ocurrió un error. Inténtalo de nuevo.",
+    "requiredNote": "El registro se activa tras la búsqueda exitosa de ORCID.",
+    "bioLabel": "Biografía",
+    "keywordsLabel": "Palabras clave",
+    "institutionLabel": "Institución",
+    "roleLabel": "Cargo",
+    "orgLabel": "Organización",
+    "whoCanJoinTitle": "¿Quién Puede Unirse?",
+    "whoCanJoin": [
+      "Investigadores",
+      "Académicos",
+      "Profesores universitarios",
+      "Estudiantes de máster y doctorado",
+      "Estudiantes de grado",
+      "Jóvenes investigadores",
+      "Investigadores científicos independientes",
+      "Personas que desean escribir artículos científicos",
+      "Profesionales que buscan colaboración internacional"
+    ],
+    "orcidExplainTitle": "¿Qué es ORCID iD?",
+    "orcidExplainDesc": "ORCID es un ID único gratuito que identifica a los investigadores a nivel internacional. Si no tienes cuenta",
+    "quote": "\"Pensemos juntos, investiguemos juntos, creemos el futuro juntos.\"",
+    "regTypeTitle": "Elige el tipo de registro",
+    "regTypeResearcher": "Investigador / Académico",
+    "regTypeResearcherDesc": "Regístrate con ORCID iD — serás aceptado en un grupo de investigación",
+    "regTypeOther": "Otro",
+    "regTypeOtherDesc": "Solo email — no serás añadido a grupos de investigación",
+    "regTypeOtherNote": "La membresía en grupos de investigación no está disponible para esta categoría.",
+    "changeBtn": "Cambiar",
+    "requiredTag": "Obligatorio",
+    "verifiedTag": "✓ Verificado",
+    "selectPlaceholder": "Seleccionar...",
+    "orcidFormatError": "Formato incorrecto — formato correcto: 0000-0000-0000-0000",
+    "errorOrcidRequired": "Por favor, busque y verifique su ORCID iD.",
+    "errorNetwork": "Error de red. Inténtelo de nuevo.",
+    "viewGroupsBtn": "Ver grupos de investigación →",
+    "activeMembersPrefix": "Actualmente",
+    "activeMembersSuffix": "investigadores se han unido a la plataforma",
+    "memberText": "¡Eres el miembro #{n} de la plataforma!",
+    "backBtn": "Back",
+    "gateSignInTitle": "Already a member?",
+    "gateSignInDesc": "Sign in to your account",
+    "gateSignUpTitle": "New here?",
+    "gateSignUpDesc": "Register with your ORCID iD",
+    "signInTitle": "Sign",
+    "signInTitleHighlight": "In",
+    "signInSubtitle": "Enter your ORCID iD to access your account",
+    "signInVerifyBtn": "Sign In",
+    "signInVerifying": "Verifying...",
+    "signInNotFound": "No registration found with this ORCID. Please sign up first.",
+    "alreadyLoggedInTitle": "Welcome back!",
+    "alreadyLoggedInDesc": "You are signed in. Visit your research group.",
+    "signOutLink": "Sign out",
+    "myGroupBtn": "My Group",
+    "signUpLink": "Sign up",
+    "signInMethod": "Choose sign-in method",
+    "signInOrcidCard": "ORCID iD",
+    "signInOrcidCardDesc": "Sign in as a researcher",
+    "signInGoogleCard": "Google",
+    "signInGoogleCardDesc": "Sign in as a supporter",
+    "googleEmailInput": "Google Email",
+    "googleEmailInputPlaceholder": "email@gmail.com",
+    "googleSignInBtn": "Sign In",
+    "googleNotFound": "No registration found with this email. Please sign up first.",
+    "roleResearcher": "Researcher",
+    "roleSupporter": "Supporter",
+    "supporterNote": "Supporters cannot join groups as researchers, but can support research activities.",
+    "alreadyLoggedInSupporterTitle": "Supporter account",
+    "alreadyLoggedInSupporterDesc": "You are signed in via Google. You can follow and support research groups.",
+    "regTypeSupporterTitle": "Supporter",
+    "regTypeSupporterDesc": "Email registration — follow and support research",
+    "supporterNameLabel": "Full Name",
+    "supporterNamePlaceholder": "Enter your name",
+    "supporterSubmitBtn": "Register",
+    "supporterSuccessTitle": "Welcome!",
+    "supporterSuccessDesc": "You have registered as a supporter."
+  },
+  "groups": {
+    "label": "Grupos de Investigación",
+    "title": "Equipos por",
+    "titleHighlight": "campo",
+    "subtitle": "Los investigadores que se unen a la plataforma se agrupan automáticamente por área de investigación.",
+    "totalLabel": "Total de investigadores registrados",
+    "activeGroups": "Grupos activos",
+    "avgMembers": "Miembros promedio/grupo",
+    "emptyTitle": "Aún no se han formado grupos",
+    "emptyDesc": "¡Podrías ser el primer investigador!",
+    "emptyBtn": "Registrarse",
+    "ctaDesc": "¿Aún no estás registrado?",
+    "ctaBtn": "Unirse a la Plataforma",
+    "memberBtn": "Enviar mensaje",
+    "members": "investigadores",
+    "memberCount": "miembros",
+    "identifyTitle": "Encuentra tu grupo",
+    "identifyDesc": "Ingresa tu ORCID iD para ver el grupo al que perteneces",
+    "identifyBtn": "Buscar",
+    "yourGroupTitle": "Tu Grupo",
+    "notMemberError": "No se encontró ningún miembro en ningún grupo con este ORCID.",
+    "logoutBtn": "Cerrar sesión",
+    "allGroupsTitle": "Todos los grupos"
+  },
+  "messages": {
+    "label": "Mensajes",
+    "title": "Bandeja de",
+    "titleHighlight": "entrada",
+    "subtitle": "Ingresa tu ORCID iD para leer los mensajes que te han enviado.",
+    "orcidLabel": "ORCID iD",
+    "checkBtn": "Verificar",
+    "noMessages": "Sin mensajes",
+    "noMessagesDesc": "Nadie te ha enviado un mensaje todavía.",
+    "found": "mensajes encontrados",
+    "sendTitle": "Enviar un mensaje",
+    "senderName": "Tu nombre",
+    "senderOrcid": "Tu ORCID iD",
+    "messageText": "Tu mensaje",
+    "sendBtn": "Enviar Mensaje",
+    "sending": "Enviando...",
+    "sentTitle": "¡Mensaje enviado!",
+    "sentDesc": "recibirá una notificación por correo.",
+    "closeBtn": "Cerrar",
+    "networkError": "Error de red.",
+    "generalError": "Ocurrió un error."
+  }
+}

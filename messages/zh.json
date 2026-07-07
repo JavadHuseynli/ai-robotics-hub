@@ -1,0 +1,529 @@
+{
+  "nav": {
+    "home": "首页",
+    "about": "关于我们",
+    "research": "研究领域",
+    "solutions": "如何运作",
+    "groups": "研究小组",
+    "messages": "消息",
+    "contact": "联系",
+    "join": "加入平台",
+    "tagline": "国际研究员团队"
+  },
+  "footer": {
+    "description": "连接全球研究人员的国际科学合作平台。",
+    "quote": "\"让我们共同思考，共同研究，共同创造未来。\"",
+    "rights": "版权所有。",
+    "motto": "科学无国界。",
+    "platform": "平台",
+    "joinUs": "加入",
+    "links": {
+      "home": "首页",
+      "about": "关于我们",
+      "research": "研究领域",
+      "solutions": "如何运作",
+      "join": "加入平台",
+      "mission": "我们的使命",
+      "vision": "我们的愿景",
+      "values": "我们的价值观"
+    }
+  },
+  "hero": {
+    "label": "全球科学合作平台",
+    "line1": "探索。",
+    "line2": "协作。",
+    "line3": "创造。",
+    "description": "<strong>国际英雄研究员团队</strong> — 汇聚全球各地研究人员的国际科学合作平台。共同撰写科学论文，开发国际项目，为全球科学问题寻找集体解决方案。",
+    "joinBtn": "加入平台",
+    "missionBtn": "了解我们的使命",
+    "researchBtn": "研究领域"
+  },
+  "stats": {
+    "researchers": "研究人员",
+    "countries": "国家",
+    "fields": "科学领域",
+    "projects": "合作项目"
+  },
+  "whatwedo": {
+    "label": "核心方向",
+    "title": "平台的核心",
+    "titleHighlight": "活动领域",
+    "subtitle": "六个关键方向，汇聚研究人员，促进知识交流，加强国际学术合作。",
+    "services": [
+      {
+        "title": "联合研究",
+        "desc": "来自不同国家的研究人员在共同主题上合作，交流想法，取得强劲的科学成果。"
+      },
+      {
+        "title": "科学论文写作",
+        "desc": "国际科学论文由团队共同准备，结构、方法论和结果符合学术标准。"
+      },
+      {
+        "title": "全球网络",
+        "desc": "研究人员与来自不同国家的学者建立联系，获得持续的国际科学合作机会。"
+      },
+      {
+        "title": "青年研究人员",
+        "desc": "为初级研究人员创造导师指导、方向引导和学术发展的机会。"
+      },
+      {
+        "title": "知识交流",
+        "desc": "成员分享学术知识、研究方法、写作经验和特定领域的方法。"
+      },
+      {
+        "title": "项目开发",
+        "desc": "在各个科学领域形成新的研究项目，并提交给会议和国际期刊。"
+      }
+    ]
+  },
+  "process": {
+    "label": "平台如何运作",
+    "title": "加入。",
+    "titleHighlight": "研究。",
+    "titleEnd": "创造。",
+    "subtitle": "通过四个简单步骤成为国际科学合作的一部分。",
+    "joinBtn": "加入科学合作",
+    "steps": [
+      {
+        "title": "加入研究小组",
+        "desc": "介绍您的研究领域、兴趣和学术目标，在线加入平台。"
+      },
+      {
+        "title": "组建团队",
+        "desc": "根据研究主题组建小组。每个团队在特定科学方向上工作。"
+      },
+      {
+        "title": "研究与写作",
+        "desc": "研究人员收集数据、分析、撰写论文并将结果调整为学术格式。"
+      },
+      {
+        "title": "展示成果",
+        "desc": "完成的科学作品可以提交给国际会议、期刊和学术平台。"
+      }
+    ]
+  },
+  "about": {
+    "label": "关于我们",
+    "title": "科学",
+    "titleHighlight": "无国界",
+    "desc1": "国际英雄研究员团队是一个科学合作平台，汇聚全球各地的研究人员、科学家、学者、学生和青年调查人员。",
+    "desc2": "平台的主要目标是为以更便捷、更系统、更国际化的方式开展科学研究创造条件。",
+    "missionTitle": "我们的使命",
+    "missionDesc": "我们的使命是汇聚研究人员的知识、经验和想法，为全球科学问题找到集体解决方案。",
+    "visionTitle": "我们的愿景",
+    "visionDesc": "我们的愿景是在全球研究人员之间建立强大、可持续且富有成效的科学合作网络。",
+    "valuesTitle": "我们的价值观",
+    "outcomesTitle": "预期成果",
+    "ctaTitle": "成为全球科学社区的一部分",
+    "ctaDesc": "分享您的研究领域，组建团队，加入国际科学合作。",
+    "ctaBtn": "立即申请",
+    "values": [
+      {
+        "title": "合作",
+        "desc": "我们相信科学成功始于合作。伟大的科学成果通过共同目标而实现。"
+      },
+      {
+        "title": "透明",
+        "desc": "开放的沟通和适当的工作分配在研究过程中发挥着重要作用。"
+      },
+      {
+        "title": "质量",
+        "desc": "每项科学工作必须按照学术标准，以质量和目的准备。"
+      },
+      {
+        "title": "创新",
+        "desc": "新想法、新方法和现代研究方法是我们平台的核心原则之一。"
+      },
+      {
+        "title": "国际视野",
+        "desc": "科学无国界。因此，我们的平台建立在全球思维和国际合作的基础上。"
+      },
+      {
+        "title": "可持续性",
+        "desc": "我们建立的科学联系和取得的成果创造了面向未来的可持续知识生态系统。"
+      }
+    ],
+    "outcomes": [
+      "加强国际科学合作",
+      "在来自不同国家的研究人员之间建立联系",
+      "准备高质量的科学论文",
+      "生成新的研究项目",
+      "支持青年研究人员的学术发展",
+      "分享科学知识和经验",
+      "寻求全球问题的集体解决方案",
+      "形成更活跃、更有成效的学术社区"
+    ]
+  },
+  "strategy": {
+    "label": "我们的战略",
+    "title": "我们的",
+    "titleHighlight": "路线图",
+    "subtitle": "IHRG 的短期、中期和长期目标——逐步建立科学合作的计划。",
+    "phases": [
+      {
+        "num": "01",
+        "tag": "短期",
+        "title": "社区建设",
+        "desc": "吸引世界各地的研究人员加入平台，并按研究领域组建第一批团队。",
+        "items": [
+          "100+ 研究人员注册",
+          "12 个领域的团队",
+          "国际会员网络",
+          "首次介绍会议"
+        ]
+      },
+      {
+        "num": "02",
+        "tag": "中期",
+        "title": "联合研究",
+        "desc": "团队开展积极研究，准备科学论文，并参加国际会议。",
+        "items": [
+          "首批联合论文",
+          "会议演讲",
+          "同行评审流程",
+          "期刊出版"
+        ]
+      },
+      {
+        "num": "03",
+        "tag": "长期",
+        "title": "全球影响",
+        "desc": "IHRG 成为国际学术平台——持久的合作关系、资助项目、学术研讨会。",
+        "items": [
+          "国际认可",
+          "资助项目",
+          "学术合作",
+          "可持续知识生态系统"
+        ]
+      }
+    ],
+    "ctaText": "成为此战略的一部分",
+    "ctaBtn": "加入平台"
+  },
+  "research": {
+    "label": "研究领域",
+    "title": "我们可以共同探索的",
+    "titleHighlight": "科学领域",
+    "subtitle": "IHRG平台涵盖各种学术领域。通过选择以下方向之一，您可以成为全球团队的一部分。",
+    "ctaTitle": "选择您的领域",
+    "ctaDesc": "在注册时指明您想要研究的科学方向。",
+    "ctaBtn": "注册",
+    "areas": [
+      {
+        "title": "技术与人工智能",
+        "desc": "人工智能、机器学习、深度学习和技术创新领域的联合研究。"
+      },
+      {
+        "title": "数据分析与商业智能",
+        "desc": "大数据分析、可视化和基于数据的商业决策。"
+      },
+      {
+        "title": "网络安全",
+        "desc": "数字安全、加密和防止网络攻击。"
+      },
+      {
+        "title": "教育与教学法",
+        "desc": "关于教育方法、数字学习和学术发展的研究。"
+      },
+      {
+        "title": "医疗卫生与医学科学",
+        "desc": "医学研究、疾病预防和医疗系统分析。"
+      },
+      {
+        "title": "社会科学",
+        "desc": "关于社会、行为、政治、文化和社会变革的研究。"
+      },
+      {
+        "title": "经济学与管理",
+        "desc": "经济发展、管理模式、财务分析和政策研究。"
+      },
+      {
+        "title": "工程学",
+        "desc": "工程学科的问题解决、创新和实践研究。"
+      },
+      {
+        "title": "生态学与环境",
+        "desc": "气候变化、生态系统保护和可持续发展研究。"
+      },
+      {
+        "title": "人文学科",
+        "desc": "历史、哲学、文学、语言学和文化的学术研究。"
+      },
+      {
+        "title": "创新与创业",
+        "desc": "新商业模式、创业、科技初创企业和创新生态系统。"
+      },
+      {
+        "title": "数字化转型",
+        "desc": "公共和商业部门数字化进程和数字变革研究。"
+      }
+    ]
+  },
+  "solutions": {
+    "label": "如何运作",
+    "title": "步骤化",
+    "titleHighlight": "研究流程",
+    "subtitle": "平台的工作原理、每个步骤的内容以及会员的好处。",
+    "benefitsTitle": "会员福利",
+    "ctaTitle": "准备好了吗？",
+    "ctaDesc": "加入国际研究团队，加速您的学术发展。",
+    "ctaBtn": "立即加入",
+    "steps": [
+      {
+        "num": "01",
+        "title": "研究人员加入在线小组",
+        "desc": "成员在线加入平台，介绍他们的研究领域、兴趣和学术目标。",
+        "features": [
+          "标注研究领域",
+          "显示学术状态",
+          "分享兴趣",
+          "创建档案"
+        ]
+      },
+      {
+        "num": "02",
+        "title": "按领域组建团队",
+        "desc": "根据研究主题创建小组。每个团队在特定科学方向上工作。",
+        "features": [
+          "找到合适的团队",
+          "来自不同国家的成员",
+          "领域专业化",
+          "活跃小组"
+        ]
+      },
+      {
+        "num": "03",
+        "title": "准备研究主题和计划",
+        "desc": "团队成员选择主题，确定目标，建立方法论并分配工作。",
+        "features": [
+          "联合选题",
+          "建立方法论",
+          "工作分配",
+          "时间表"
+        ]
+      },
+      {
+        "num": "04",
+        "title": "开展论文和项目工作",
+        "desc": "研究人员收集数据、分析、撰写论文并将结果调整为学术格式。",
+        "features": [
+          "数据收集",
+          "联合分析",
+          "学术写作",
+          "同行评审"
+        ]
+      },
+      {
+        "num": "05",
+        "title": "在国际层面展示成果",
+        "desc": "完成的科学作品可以提交给国际会议、期刊和学术平台。",
+        "features": [
+          "会议报告",
+          "期刊发表",
+          "学术平台",
+          "国际认可"
+        ]
+      }
+    ],
+    "benefits": [
+      {
+        "title": "国际联系",
+        "desc": "认识来自不同国家的研究人员，建立新的科学关系。"
+      },
+      {
+        "title": "团队合作",
+        "desc": "研究人员不是单独工作，而是作为团队工作，取得更强的成果。"
+      },
+      {
+        "title": "科学写作技能",
+        "desc": "发展撰写论文、构建结构和使用学术语言的技能。"
+      },
+      {
+        "title": "参与新项目",
+        "desc": "加入各个领域的科学项目，创建新举措。"
+      },
+      {
+        "title": "学术发展",
+        "desc": "平台帮助青年研究人员更容易地进入学术世界。"
+      },
+      {
+        "title": "全球影响",
+        "desc": "准备国际认可的学术作品，在科学界占有一席之地。"
+      }
+    ]
+  },
+  "contact": {
+    "label": "注册",
+    "title": "加入",
+    "titleHighlight": "平台",
+    "subtitle": "输入您的ORCID iD，让您的档案自动填写，然后完成注册。",
+    "orcidSection": "ORCID iD",
+    "orcidPlaceholder": "0000-0000-0000-0000",
+    "orcidBtn": "搜索",
+    "orcidSearching": "搜索中...",
+    "orcidNotFound": "未找到ORCID。请手动输入您的信息。",
+    "orcidFound": "找到ORCID档案",
+    "nameLabel": "姓名",
+    "namePlaceholder": "输入您的姓名",
+    "emailLabel": "电子邮件",
+    "emailPlaceholder": "email@example.com",
+    "countryLabel": "国家",
+    "countryPlaceholder": "选择国家...",
+    "statusLabel": "学术状态",
+    "statusOptions": [
+      "学生（本科）",
+      "硕士研究生",
+      "博士候选人",
+      "博士后",
+      "教授/讲师",
+      "独立研究员",
+      "其他"
+    ],
+    "areaLabel": "研究领域",
+    "areaOptions": [
+      "技术与人工智能",
+      "数据分析",
+      "网络安全",
+      "教育与教学法",
+      "医疗卫生与医学",
+      "社会科学",
+      "经济学与管理",
+      "工程学",
+      "生态学",
+      "人文学科",
+      "创新与创业",
+      "数字化转型",
+      "其他"
+    ],
+    "messageLabel": "简短说明（可选）",
+    "messagePlaceholder": "您的研究兴趣、期望...",
+    "submitBtn": "完成注册",
+    "submitting": "提交中...",
+    "successTitle": "注册完成！",
+    "successDesc": "感谢您加入平台。我们将很快与您联系。",
+    "errorDuplicate": "此ORCID已注册。",
+    "errorEmailDuplicate": "此电子邮件已注册。",
+    "errorGeneral": "发生错误。请重试。",
+    "requiredNote": "成功搜索ORCID后注册将激活。",
+    "bioLabel": "个人简介",
+    "keywordsLabel": "关键词",
+    "institutionLabel": "机构",
+    "roleLabel": "职位",
+    "orgLabel": "组织",
+    "whoCanJoinTitle": "谁可以加入？",
+    "whoCanJoin": [
+      "研究人员",
+      "学者",
+      "大学讲师",
+      "硕士和博士生",
+      "本科生",
+      "青年研究人员",
+      "独立科学研究人员",
+      "希望撰写科学文章的人士",
+      "寻求国际合作的专业人士"
+    ],
+    "orcidExplainTitle": "什么是ORCID iD？",
+    "orcidExplainDesc": "ORCID是一个免费的唯一ID，可在国际上识别研究人员。如果您没有账户",
+    "quote": "\"共同思考，共同探索，共同创造未来。\"",
+    "regTypeTitle": "选择注册类型",
+    "regTypeResearcher": "研究人员 / 学者",
+    "regTypeResearcherDesc": "使用ORCID iD注册 — 您将被接受加入研究小组",
+    "regTypeOther": "其他",
+    "regTypeOtherDesc": "仅限邮箱 — 您不会被添加到研究小组",
+    "regTypeOtherNote": "此类别无法加入研究小组。",
+    "changeBtn": "更改",
+    "requiredTag": "必填",
+    "verifiedTag": "✓ 已验证",
+    "selectPlaceholder": "选择...",
+    "orcidFormatError": "格式无效 — 正确格式：0000-0000-0000-0000",
+    "errorOrcidRequired": "请搜索并验证您的ORCID iD。",
+    "errorNetwork": "网络错误。请重试。",
+    "viewGroupsBtn": "查看研究小组 →",
+    "activeMembersPrefix": "目前",
+    "activeMembersSuffix": "名研究人员已加入平台",
+    "memberText": "您是平台第{n}位成员！",
+    "backBtn": "Back",
+    "gateSignInTitle": "Already a member?",
+    "gateSignInDesc": "Sign in to your account",
+    "gateSignUpTitle": "New here?",
+    "gateSignUpDesc": "Register with your ORCID iD",
+    "signInTitle": "Sign",
+    "signInTitleHighlight": "In",
+    "signInSubtitle": "Enter your ORCID iD to access your account",
+    "signInVerifyBtn": "Sign In",
+    "signInVerifying": "Verifying...",
+    "signInNotFound": "No registration found with this ORCID. Please sign up first.",
+    "alreadyLoggedInTitle": "Welcome back!",
+    "alreadyLoggedInDesc": "You are signed in. Visit your research group.",
+    "signOutLink": "Sign out",
+    "myGroupBtn": "My Group",
+    "signUpLink": "Sign up",
+    "signInMethod": "Choose sign-in method",
+    "signInOrcidCard": "ORCID iD",
+    "signInOrcidCardDesc": "Sign in as a researcher",
+    "signInGoogleCard": "Google",
+    "signInGoogleCardDesc": "Sign in as a supporter",
+    "googleEmailInput": "Google Email",
+    "googleEmailInputPlaceholder": "email@gmail.com",
+    "googleSignInBtn": "Sign In",
+    "googleNotFound": "No registration found with this email. Please sign up first.",
+    "roleResearcher": "Researcher",
+    "roleSupporter": "Supporter",
+    "supporterNote": "Supporters cannot join groups as researchers, but can support research activities.",
+    "alreadyLoggedInSupporterTitle": "Supporter account",
+    "alreadyLoggedInSupporterDesc": "You are signed in via Google. You can follow and support research groups.",
+    "regTypeSupporterTitle": "Supporter",
+    "regTypeSupporterDesc": "Email registration — follow and support research",
+    "supporterNameLabel": "Full Name",
+    "supporterNamePlaceholder": "Enter your name",
+    "supporterSubmitBtn": "Register",
+    "supporterSuccessTitle": "Welcome!",
+    "supporterSuccessDesc": "You have registered as a supporter."
+  },
+  "groups": {
+    "label": "研究小组",
+    "title": "按领域划分的",
+    "titleHighlight": "团队",
+    "subtitle": "加入平台的研究人员按研究领域自动分组。",
+    "totalLabel": "注册研究人员总数",
+    "activeGroups": "活跃小组",
+    "avgMembers": "平均成员/组",
+    "emptyTitle": "尚未形成任何小组",
+    "emptyDesc": "您可以成为第一位研究人员！",
+    "emptyBtn": "注册",
+    "ctaDesc": "还没有注册？",
+    "ctaBtn": "加入平台",
+    "memberBtn": "发送消息",
+    "members": "位研究人员",
+    "memberCount": "成员",
+    "identifyTitle": "找到您的小组",
+    "identifyDesc": "输入您的ORCID iD查看您所属的小组",
+    "identifyBtn": "查找",
+    "yourGroupTitle": "您的小组",
+    "notMemberError": "未找到使用此ORCID的任何小组成员。",
+    "logoutBtn": "退出",
+    "allGroupsTitle": "所有小组"
+  },
+  "messages": {
+    "label": "消息",
+    "title": "收件",
+    "titleHighlight": "箱",
+    "subtitle": "输入您的ORCID iD以阅读发送给您的消息。",
+    "orcidLabel": "ORCID iD",
+    "checkBtn": "检查",
+    "noMessages": "没有消息",
+    "noMessagesDesc": "还没有人给您发送消息。",
+    "found": "条消息",
+    "sendTitle": "发送消息",
+    "senderName": "您的姓名",
+    "senderOrcid": "您的ORCID iD",
+    "messageText": "您的消息",
+    "sendBtn": "发送消息",
+    "sending": "发送中...",
+    "sentTitle": "消息已发送！",
+    "sentDesc": "将收到电子邮件通知。",
+    "closeBtn": "关闭",
+    "networkError": "网络错误。",
+    "generalError": "发生错误。"
+  }
+}

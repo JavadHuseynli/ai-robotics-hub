@@ -1,0 +1,529 @@
+{
+  "nav": {
+    "home": "Ana Səhifə",
+    "about": "Haqqımızda",
+    "research": "Tədqiqat Sahələri",
+    "solutions": "Necə İşləyir",
+    "groups": "Qruplar",
+    "messages": "Mesajlar",
+    "contact": "Əlaqə",
+    "join": "Platformaya Qoşul",
+    "tagline": "Beynəlxalq Tədqiqatçılar Qrupu"
+  },
+  "footer": {
+    "description": "Dünyanın müxtəlif ölkələrindən olan tədqiqatçıları birləşdirən qlobal elmi əməkdaşlıq platforması.",
+    "quote": "\"Birlikdə düşünək, birlikdə araşdıraq, birlikdə gələcəyi yaradaq.\"",
+    "rights": "Bütün hüquqlar qorunur.",
+    "motto": "Elm sərhəd tanımır.",
+    "platform": "Platforma",
+    "joinUs": "Qoşulun",
+    "links": {
+      "home": "Ana Səhifə",
+      "about": "Haqqımızda",
+      "research": "Tədqiqat Sahələri",
+      "solutions": "Necə İşləyir",
+      "join": "Platformaya Qoşul",
+      "mission": "Missiyamız",
+      "vision": "Vizyonumuz",
+      "values": "Dəyərlərimiz"
+    }
+  },
+  "hero": {
+    "label": "Qlobal Elmi Əməkdaşlıq Platforması",
+    "line1": "ARAŞDIR.",
+    "line2": "ƏMƏKDAŞLIQ.",
+    "line3": "YARAT.",
+    "description": "<strong>Beynəlxalq Qəhrəman Tədqiqatçılar Qrupu</strong> — dünyanın müxtəlif ölkələrindən olan tədqiqatçıları bir araya gətirən qlobal elmi əməkdaşlıq platforması. Birgə elmi məqalələr yazın, beynəlxalq layihələr hazırlayın, qlobal elmi problemlərə ortaq həll yolları tapın.",
+    "joinBtn": "Platformaya Qoşul",
+    "missionBtn": "Missiyamızı Kəşf Et",
+    "researchBtn": "Tədqiqat Sahələri"
+  },
+  "stats": {
+    "researchers": "Tədqiqatçı",
+    "countries": "Ölkə",
+    "fields": "Elmi Sahə",
+    "projects": "Birgə Layihə"
+  },
+  "whatwedo": {
+    "label": "Əsas İstiqamətlər",
+    "title": "Platformanın əsas",
+    "titleHighlight": "fəaliyyət sahələri",
+    "subtitle": "Tədqiqatçıları bir araya gətirən, bilik mübadiləsini asanlaşdıran və beynəlxalq akademik əməkdaşlığı gücləndirən altı əsas istiqamət.",
+    "services": [
+      {
+        "title": "Birgə Tədqiqat",
+        "desc": "Fərqli ölkələrdən olan tədqiqatçılar ortaq mövzular üzərində birlikdə işləyir, ideyaları paylaşır və güclü elmi nəticələr əldə edirlər."
+      },
+      {
+        "title": "Elmi Məqalə Yazılması",
+        "desc": "Komanda şəklində beynəlxalq elmi məqalələr hazırlanır, struktur, metodologiya və nəticələr akademik standartlara uyğun formalaşdırılır."
+      },
+      {
+        "title": "Qlobal Şəbəkə",
+        "desc": "Tədqiqatçılar fərqli ölkələrdən olan akademiklərlə əlaqə qurur, davamlı beynəlxalq elmi əməkdaşlıq imkanları əldə edirlər."
+      },
+      {
+        "title": "Gənc Tədqiqatçılar",
+        "desc": "Yeni başlayan araşdırmaçılar üçün mentorluq, istiqamətləndirmə və akademik inkişaf imkanları yaradılır."
+      },
+      {
+        "title": "Bilik Mübadiləsi",
+        "desc": "Üzvlər akademik biliklərini, tədqiqat metodlarını, yazı təcrübələrini və sahə üzrə yanaşmalarını paylaşırlar."
+      },
+      {
+        "title": "Layihə İnkişafı",
+        "desc": "Müxtəlif elmi sahələr üzrə yeni araşdırma layihələri formalaşdırılır, konfranslara və beynəlxalq jurnallara təqdim olunur."
+      }
+    ]
+  },
+  "process": {
+    "label": "Platforma Necə İşləyir?",
+    "title": "Qoşul.",
+    "titleHighlight": "Araşdır.",
+    "titleEnd": "Yarat.",
+    "subtitle": "Dörd sadə addımla beynəlxalq elmi əməkdaşlığın bir hissəsi ol.",
+    "joinBtn": "Elmi Əməkdaşlığa Qoşul",
+    "steps": [
+      {
+        "title": "Qrupa Qoşul",
+        "desc": "Tədqiqat sahənizi, maraqlarınızı və akademik məqsədlərinizi təqdim edərək platformaya online qoşulun."
+      },
+      {
+        "title": "Komanda Qur",
+        "desc": "Tədqiqat mövzularına uyğun qruplar yaradılır. Hər komanda müəyyən bir elmi istiqamət üzrə işləyir."
+      },
+      {
+        "title": "Araşdır & Yaz",
+        "desc": "Tədqiqatçılar məlumat toplayır, analiz edir, məqalə yazır və nəticələri akademik formata uyğunlaşdırırlar."
+      },
+      {
+        "title": "Nəticəni Təqdim Et",
+        "desc": "Hazırlanan elmi işlər beynəlxalq konfranslara, jurnallara və akademik platformalara təqdim edilir."
+      }
+    ]
+  },
+  "about": {
+    "label": "Haqqımızda",
+    "title": "Elm",
+    "titleHighlight": "sərhəd tanımır",
+    "desc1": "Beynəlxalq Qəhrəman Tədqiqatçılar Qrupu dünyanın müxtəlif ölkələrində yaşayan tədqiqatçıları, alimləri, akademikləri, tələbələri və gənc araşdırmaçıları bir araya gətirən elmi əməkdaşlıq platformasıdır.",
+    "desc2": "Platformanın əsas məqsədi elmi tədqiqatların daha əlçatan, daha sistemli və daha beynəlxalq səviyyədə aparılmasına şərait yaratmaqdır. Burada tədqiqatçılar öz biliklərini paylaşır, yeni layihələr üzərində birlikdə işləyir, elmi məqalələr hazırlayır və akademik inkişaf üçün güclü əlaqələr qururlar.",
+    "missionTitle": "Missiyamız",
+    "missionDesc": "Missiyamız tədqiqatçıların bilik, təcrübə və ideyalarını birləşdirərək qlobal elmi problemlərə ortaq həll yolları tapmaqdır. Biz inanırıq ki, böyük elmi nəticələr əməkdaşlıq, fikir mübadiləsi və ortaq məqsədlər vasitəsilə daha güclü şəkildə ortaya çıxır.",
+    "visionTitle": "Vizyonumuz",
+    "visionDesc": "Vizyonumuz dünya üzrə tədqiqatçılar arasında güclü, davamlı və məhsuldar elmi əməkdaşlıq şəbəkəsi yaratmaqdır. Gələcəkdə bu platformanın beynəlxalq elmi məqalələrin, tədqiqat layihələrinin, akademik seminarların mərkəzinə çevrilməsini hədəfləyirik.",
+    "valuesTitle": "Dəyərlərimiz",
+    "outcomesTitle": "Gözlənilən Nəticələr",
+    "ctaTitle": "Qlobal elmi icmanın bir hissəsi ol",
+    "ctaDesc": "Tədqiqat sahənizi paylaşın, komanda qurun və beynəlxalq elmi əməkdaşlığa qoşulun.",
+    "ctaBtn": "Müraciət Et",
+    "values": [
+      {
+        "title": "Əməkdaşlıq",
+        "desc": "Biz inanırıq ki, elmi uğur əməkdaşlıqdan başlayır. Böyük elmi nəticələr ortaq məqsədlər vasitəsilə güclü şəkildə ortaya çıxır."
+      },
+      {
+        "title": "Şəffaflıq",
+        "desc": "Tədqiqat prosesində açıq kommunikasiya və düzgün iş bölgüsü mühüm rol oynayır. Hər addımda aydın ünsiyyət quruluq."
+      },
+      {
+        "title": "Keyfiyyət",
+        "desc": "Hər bir elmi iş akademik standartlara uyğun, keyfiyyətli və məqsədyönlü hazırlanmalıdır. Mediokr nəticəni qəbul etmirik."
+      },
+      {
+        "title": "İnnovasiya",
+        "desc": "Yeni ideyalar, yeni yanaşmalar və müasir tədqiqat metodları platformamız üçün əsas prinsiplərdən biridir."
+      },
+      {
+        "title": "Beynəlxalq Baxış",
+        "desc": "Elm sərhəd tanımır. Buna görə platformamız qlobal düşüncə və beynəlxalq əməkdaşlıq üzərinde qurulur."
+      },
+      {
+        "title": "Davamlılıq",
+        "desc": "Qurduğumuz elmi əlaqələr, əldə etdiyimiz nəticələr gələcəyə yönəlmiş, davamlı bir bilik ekosistemi yaradır."
+      }
+    ],
+    "outcomes": [
+      "Beynəlxalq elmi əməkdaşlığın güclənməsi",
+      "Müxtəlif ölkələrdən olan tədqiqatçılar arasında əlaqələrin qurulması",
+      "Keyfiyyətli elmi məqalələrin hazırlanması",
+      "Yeni tədqiqat layihələrinin ortaya çıxması",
+      "Gənc tədqiqatçıların akademik inkişafının dəstəklənməsi",
+      "Elmi bilik və təcrübənin paylaşılması",
+      "Qlobal problemlərə birgə həll yollarının axtarılması",
+      "Akademik mühitdə daha aktiv və məhsuldar icmanın formalaşması"
+    ]
+  },
+  "strategy": {
+    "label": "Strategiyamız",
+    "title": "İnkişaf",
+    "titleHighlight": "yol xəritəmiz",
+    "subtitle": "IHRG-nin qısamüddətli, ortamüddətli və uzunmüddətli hədəfləri — elmi əməkdaşlığı addım-addım qurmaq planı.",
+    "phases": [
+      {
+        "num": "01",
+        "tag": "Qısamüddətli",
+        "title": "İcma Qurulması",
+        "desc": "Dünya üzrə tədqiqatçıları platformaya cəlb etmək, tədqiqat sahələri üzrə ilk qrupları formalaşdırmaq.",
+        "items": [
+          "100+ tədqiqatçı qeydiyyatı",
+          "12 sahə üzrə qrup yaradılması",
+          "Beynəlxalq üzv şəbəkəsi",
+          "İlk tanışlıq toplantıları"
+        ]
+      },
+      {
+        "num": "02",
+        "tag": "Ortamüddətli",
+        "title": "Birgə Tədqiqat",
+        "desc": "Komandalar aktiv tədqiqat proseslərinə başlayır, elmi məqalələr hazırlanır, konfranslara iştirak edilir.",
+        "items": [
+          "İlk birgə məqalələr",
+          "Konfrans təqdimatları",
+          "Peer-review prosesi",
+          "Jurnal nəşrləri"
+        ]
+      },
+      {
+        "num": "03",
+        "tag": "Uzunmüddətli",
+        "title": "Qlobal Təsir",
+        "desc": "IHRG beynəlxalq elmi platformaya çevrilir — daimi əməkdaşlıqlar, qrant layihələri, akademik seminarlar.",
+        "items": [
+          "Beynəlxalq tanınma",
+          "Qrant layihələri",
+          "Akademik tərəfdaşlıqlar",
+          "Davamlı bilik ekosistemi"
+        ]
+      }
+    ],
+    "ctaText": "Bu strategiyanın bir parçası ol",
+    "ctaBtn": "Platformaya Qoşul"
+  },
+  "research": {
+    "label": "Tədqiqat Sahələri",
+    "title": "Birgə araşdıra biləcəyimiz",
+    "titleHighlight": "elmi sahələr",
+    "subtitle": "IHRG platforması müxtəlif akademik sahələri əhatə edir. Aşağıdakı istiqamətlərdən birini seçərək qlobal komandanın bir hissəsi ola bilərsiniz.",
+    "ctaTitle": "Öz sahənizi seçin",
+    "ctaDesc": "Hansı elmi istiqamətdə tədqiqat aparmaq istədiyinizi qeydiyyat zamanı bildirin.",
+    "ctaBtn": "Qeydiyyatdan keç",
+    "areas": [
+      {
+        "title": "Texnologiya və Süni İntellekt",
+        "desc": "AI, machine learning, dərin öyrənmə və texnoloji innovasiyalar sahəsində birgə tədqiqatlar."
+      },
+      {
+        "title": "Data Analitika və Biznes İntellekti",
+        "desc": "Böyük verilənlər analizi, vizualizasiya, biznes qərarlarının verilənlərə əsaslanması."
+      },
+      {
+        "title": "Kibertəhlükəsizlik",
+        "desc": "Rəqəmsal təhlükəsizlik, şifrələmə, kiberhücumların qarşısının alınması."
+      },
+      {
+        "title": "Təhsil və Pedaqogika",
+        "desc": "Təhsil metodları, rəqəmsal öyrənmə, akademik inkişaf üzrə araşdırmalar."
+      },
+      {
+        "title": "Səhiyyə və Tibb Elmləri",
+        "desc": "Tibbi araşdırmalar, xəstəliklərin qarşısının alınması, sağlamlıq sistemlərinin analizi."
+      },
+      {
+        "title": "Sosial Elmlər",
+        "desc": "Cəmiyyət, davranış, siyasət, mədəniyyət və sosial dəyişikliklər üzrə tədqiqatlar."
+      },
+      {
+        "title": "İqtisadiyyat və İdarəetmə",
+        "desc": "İqtisadi inkişaf, idarəetmə modelləri, maliyyə analizi və siyasət araşdırmaları."
+      },
+      {
+        "title": "Mühəndislik",
+        "desc": "Müxtəlif mühəndislik sahələrində problem həlli, innovasiya və praktik tədqiqatlar."
+      },
+      {
+        "title": "Ekologiya və Ətraf Mühit",
+        "desc": "İqlim dəyişikliyi, ekosistemlərin mühafizəsi, davamlı inkişaf tədqiqatları."
+      },
+      {
+        "title": "Humanitar Elmlər",
+        "desc": "Tarix, fəlsəfə, ədəbiyyat, dilçilik və mədəniyyət üzrə akademik araşdırmalar."
+      },
+      {
+        "title": "İnnovasiya və Startap",
+        "desc": "Yeni iş modelləri, girişimçilik, texnologiya startapları və innovasiya ekosistemi."
+      },
+      {
+        "title": "Rəqəmsal Transformasiya",
+        "desc": "Rəqəmsallaşma prosesləri, dövlət və biznes sektorlarında rəqəmsal dəyişim tədqiqatları."
+      }
+    ]
+  },
+  "solutions": {
+    "label": "Necə İşləyir",
+    "title": "Addım-addım",
+    "titleHighlight": "tədqiqat prosesi",
+    "subtitle": "Platformanın iş prinsipi, hər addımın məzmunu və üzvlər üçün faydaları.",
+    "benefitsTitle": "Üzvlük Faydaları",
+    "ctaTitle": "Hazırsınız?",
+    "ctaDesc": "Beynəlxalq tədqiqat qrupuna qoşulun və akademik inkişafınızı sürətləndirin.",
+    "ctaBtn": "İndi Qoşul",
+    "steps": [
+      {
+        "num": "01",
+        "title": "Tədqiqatçılar Online Qrupa Qoşulur",
+        "desc": "Üzvlər platformaya online şəkildə qoşulur və öz tədqiqat sahələrini, maraqlarını və akademik məqsədlərini təqdim edirlər.",
+        "features": [
+          "Tədqiqat sahəsini qeyd et",
+          "Akademik statusunu göstər",
+          "Maraq dairəni paylaş",
+          "Profil yarat"
+        ]
+      },
+      {
+        "num": "02",
+        "title": "Sahələr Üzrə Komandalar Formalaşır",
+        "desc": "Tədqiqat mövzularına uyğun olaraq qruplar yaradılır. Hər komanda müəyyən bir elmi istiqamət üzrə işləyir.",
+        "features": [
+          "Uyğun komanda tap",
+          "Fərqli ölkələrdən üzvlər",
+          "Sahə üzrə ixtisaslaşma",
+          "Aktiv qruplar"
+        ]
+      },
+      {
+        "num": "03",
+        "title": "Mövzu və Tədqiqat Planı Hazırlanır",
+        "desc": "Komanda üzvləri mövzunu seçir, məqsədi müəyyənləşdirir, metodologiya qurur və iş bölgüsü aparırlar.",
+        "features": [
+          "Birgə mövzu seçimi",
+          "Metodologiya qurulması",
+          "İş bölgüsü",
+          "Zaman çerçivəsi"
+        ]
+      },
+      {
+        "num": "04",
+        "title": "Məqalə və Layihə Üzərində İş Aparılır",
+        "desc": "Tədqiqatçılar məlumat toplayır, analiz edir, məqalə yazır və nəticələri akademik formata uyğunlaşdırırlar.",
+        "features": [
+          "Məlumat toplanması",
+          "Birgə analiz",
+          "Akademik yazı",
+          "Peer review"
+        ]
+      },
+      {
+        "num": "05",
+        "title": "Nəticələr Beynəlxalq Səviyyədə Təqdim Olunur",
+        "desc": "Hazırlanan elmi işlər beynəlxalq konfranslara, jurnallara və akademik platformalara təqdim edilə bilər.",
+        "features": [
+          "Konfrans təqdimatları",
+          "Jurnal nəşrləri",
+          "Akademik platformalar",
+          "Beynəlxalq tanınma"
+        ]
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Beynəlxalq Əlaqələr",
+        "desc": "Müxtəlif ölkələrdən olan tədqiqatçılarla tanış olun, yeni elmi əlaqələr qurun."
+      },
+      {
+        "title": "Komanda İlə İşləmə",
+        "desc": "Tədqiqatçılar tək deyil, komanda şəklində işləyərək daha güclü nəticələr əldə edirlər."
+      },
+      {
+        "title": "Elmi Yazı Bacarıqları",
+        "desc": "Məqalə yazmaq, struktur qurmaq, akademik dil istifadə etmək bacarıqları inkişaf edir."
+      },
+      {
+        "title": "Yeni Layihələrdə İştirak",
+        "desc": "Müxtəlif sahələr üzrə elmi layihələrə qoşulun, yeni təşəbbüslər yaradın."
+      },
+      {
+        "title": "Akademik İnkişaf",
+        "desc": "Platforma gənc tədqiqatçıların akademik dünyaya daha rahat daxil olmasına kömək edir."
+      },
+      {
+        "title": "Qlobal Nəticə",
+        "desc": "Beynəlxalq səviyyədə tanınan akademik işlər hazırlayın, elmi icmada yer qazanın."
+      }
+    ]
+  },
+  "contact": {
+    "label": "Qeydiyyat",
+    "title": "Platformaya",
+    "titleHighlight": "qoşulun",
+    "subtitle": "ORCID iD-nizi daxil edin, profiliniz avtomatik doldurulsun, sonra qeydiyyatı tamamlayın.",
+    "orcidSection": "ORCID iD",
+    "orcidPlaceholder": "0000-0000-0000-0000",
+    "orcidBtn": "Axtar",
+    "orcidSearching": "Axtarılır...",
+    "orcidNotFound": "ORCID tapılmadı. Məlumatları əl ilə daxil edin.",
+    "orcidFound": "ORCID profili tapıldı",
+    "nameLabel": "Ad və Soyad",
+    "namePlaceholder": "Adınızı və soyadınızı yazın",
+    "emailLabel": "Email",
+    "emailPlaceholder": "email@example.com",
+    "countryLabel": "Ölkə",
+    "countryPlaceholder": "Ölkə seçin...",
+    "statusLabel": "Akademik Status",
+    "statusOptions": [
+      "Tələbə (Bakalavriat)",
+      "Magistr",
+      "Doktorant (PhD)",
+      "Post-doktorant",
+      "Professor / Müəllim",
+      "Müstəqil Tədqiqatçı",
+      "Digər"
+    ],
+    "areaLabel": "Tədqiqat Sahəsi",
+    "areaOptions": [
+      "Texnologiya və Süni İntellekt",
+      "Data Analitika",
+      "Kibertəhlükəsizlik",
+      "Təhsil və Pedaqogika",
+      "Səhiyyə və Tibb",
+      "Sosial Elmlər",
+      "İqtisadiyyat və İdarəetmə",
+      "Mühəndislik",
+      "Ekologiya",
+      "Humanitar Elmlər",
+      "İnnovasiya və Startap",
+      "Rəqəmsal Transformasiya",
+      "Digər"
+    ],
+    "messageLabel": "Qısa Məlumat (ixtiyari)",
+    "messagePlaceholder": "Tədqiqat maraqlarınız, gözləntiləriniz...",
+    "submitBtn": "Qeydiyyatı Tamamla",
+    "submitting": "Göndərilir...",
+    "successTitle": "Qeydiyyat Tamamlandı!",
+    "successDesc": "Platformaya qoşulduğunuz üçün təşəkkür edirik. Tezliklə əlaqə saxlayacağıq.",
+    "errorDuplicate": "Bu ORCID artıq qeydiyyatdan keçib.",
+    "errorEmailDuplicate": "Bu email artıq qeydiyyatdan keçib.",
+    "errorGeneral": "Xəta baş verdi. Yenidən cəhd edin.",
+    "requiredNote": "ORCID axtarışı uğurla tamamlandıqdan sonra qeydiyyat aktiv olur.",
+    "bioLabel": "Bio",
+    "keywordsLabel": "Açar sözlər",
+    "institutionLabel": "Qurum",
+    "roleLabel": "Vəzifə",
+    "orgLabel": "Qurum",
+    "whoCanJoinTitle": "Kimlər Qoşula Bilər?",
+    "whoCanJoin": [
+      "Tədqiqatçılar",
+      "Akademiklər",
+      "Universitet müəllimləri",
+      "Magistr və doktorantlar",
+      "Bakalavr tələbələri",
+      "Gənc araşdırmaçılar",
+      "Müstəqil elmi tədqiqatçılar",
+      "Elmi məqalə yazmaq istəyən şəxslər",
+      "Beynəlxalq əməkdaşlıq axtaran mütəxəssislər"
+    ],
+    "orcidExplainTitle": "ORCID iD nədir?",
+    "orcidExplainDesc": "ORCID tədqiqatçıları beynəlxalq səviyyədə identifikasiya edən pulsuz unikal ID-dir. Hesabınız yoxdursa",
+    "quote": "\"Birlikdə düşünək, birlikdə araşdıraq, birlikdə gələcəyi yaradaq.\"",
+    "regTypeTitle": "Qeydiyyat növünü seçin",
+    "regTypeResearcher": "Tədqiqatçı / Akademik",
+    "regTypeResearcherDesc": "ORCID iD ilə qeydiyyat — tədqiqat qrupuna qəbul olunursunuz",
+    "regTypeOther": "Digər",
+    "regTypeOtherDesc": "Yalnız email ilə — tədqiqat qrupuna qəbul olunmursunuz",
+    "regTypeOtherNote": "Bu kateqoriyada tədqiqat qruplarına üzv olmaq mümkün deyil.",
+    "changeBtn": "Dəyiş",
+    "requiredTag": "Məcburi",
+    "verifiedTag": "✓ Doğrulandı",
+    "selectPlaceholder": "Seçin...",
+    "orcidFormatError": "Format yanlışdır — düzgün format: 0000-0000-0000-0000",
+    "errorOrcidRequired": "Zəhmət olmasa ORCID iD-nizi axtarın və təsdiqləyin.",
+    "errorNetwork": "Şəbəkə xətası. Yenidən cəhd edin.",
+    "viewGroupsBtn": "Tədqiqat qruplarına bax →",
+    "activeMembersPrefix": "Hal-hazırda",
+    "activeMembersSuffix": "tədqiqatçı platformaya qoşulub",
+    "memberText": "Siz platformanın {n}-ci üzvüsünüz!",
+    "backBtn": "Geri",
+    "gateSignInTitle": "Artıq üzvsünüz?",
+    "gateSignInDesc": "Hesabınıza daxil olun",
+    "gateSignUpTitle": "Yeni üzv olmaq?",
+    "gateSignUpDesc": "ORCID iD ilə qeydiyyatdan keçin",
+    "signInTitle": "Daxil",
+    "signInTitleHighlight": "olun",
+    "signInSubtitle": "ORCID iD-nizi daxil edərək qeydiyyatınızı təsdiq edin",
+    "signInVerifyBtn": "Daxil ol",
+    "signInVerifying": "Yoxlanılır...",
+    "signInNotFound": "Bu ORCID ilə qeydiyyat tapılmadı. Əvvəlcə qeydiyyatdan keçin.",
+    "alreadyLoggedInTitle": "Xoş gəldiniz!",
+    "alreadyLoggedInDesc": "Artıq daxil olmusunuz. Tədqiqat qrupunuzu görə bilərsiniz.",
+    "signOutLink": "Çıxış et",
+    "myGroupBtn": "Qrupuma bax",
+    "signUpLink": "Qeydiyyatdan keç",
+    "signInMethod": "Giriş metodunu seçin",
+    "signInOrcidCard": "ORCID iD",
+    "signInOrcidCardDesc": "Tədqiqatçı kimi daxil olun",
+    "signInGoogleCard": "Google",
+    "signInGoogleCardDesc": "Dəstəkçi kimi daxil olun",
+    "googleEmailInput": "Google Email",
+    "googleEmailInputPlaceholder": "email@gmail.com",
+    "googleSignInBtn": "Daxil ol",
+    "googleNotFound": "Bu email ilə qeydiyyat tapılmadı. Əvvəlcə qeydiyyatdan keçin.",
+    "roleResearcher": "Tədqiqatçı",
+    "roleSupporter": "Dəstəkçi",
+    "supporterNote": "Dəstəkçilər tədqiqatçı kimi qruplara daxil ola bilməz, lakin tədqiqat fəaliyyətlərini dəstəkləyə bilər.",
+    "alreadyLoggedInSupporterTitle": "Dəstəkçi hesabındasınız!",
+    "alreadyLoggedInSupporterDesc": "Google ilə daxil olmusunuz. Tədqiqat qruplarını izləyə bilərsiniz.",
+    "regTypeSupporterTitle": "Dəstəkçi",
+    "regTypeSupporterDesc": "Email ilə qeydiyyat — tədqiqatları izləyin və dəstəkləyin",
+    "supporterNameLabel": "Ad Soyad",
+    "supporterNamePlaceholder": "Adınızı daxil edin",
+    "supporterSubmitBtn": "Qeydiyyatdan keç",
+    "supporterSuccessTitle": "Xoş gəldiniz!",
+    "supporterSuccessDesc": "Dəstəkçi kimi platformaya qeydiyyatdan keçdiniz."
+  },
+  "groups": {
+    "label": "Tədqiqat Qrupları",
+    "title": "Sahə üzrə",
+    "titleHighlight": "komandalar",
+    "subtitle": "Platformaya qoşulan tədqiqatçılar tədqiqat sahələrinə görə avtomatik qruplara bölünür.",
+    "totalLabel": "Ümumi qeydiyyatdan keçmiş tədqiqatçı",
+    "activeGroups": "Aktiv qrup",
+    "avgMembers": "Orta üzv/qrup",
+    "emptyTitle": "Hələ qrup formalaşmayıb",
+    "emptyDesc": "İlk tədqiqatçı siz ola bilərsiniz!",
+    "emptyBtn": "Qeydiyyatdan keç",
+    "ctaDesc": "Hələ qeydiyyatdan keçməmisiniz?",
+    "ctaBtn": "Platformaya Qoşul",
+    "memberBtn": "Mesaj göndər",
+    "members": "tədqiqatçı",
+    "memberCount": "üzv",
+    "identifyTitle": "Qrupunuzu tapın",
+    "identifyDesc": "ORCID iD-nizi daxil edərək üzv olduğunuz qrupu görün",
+    "identifyBtn": "Tap",
+    "yourGroupTitle": "Sizin Qrupunuz",
+    "notMemberError": "Bu ORCID ilə heç bir qrupda üzv tapılmadı.",
+    "logoutBtn": "Çıxış",
+    "allGroupsTitle": "Bütün Qruplar"
+  },
+  "messages": {
+    "label": "Mesajlar",
+    "title": "Gələn",
+    "titleHighlight": "qutu",
+    "subtitle": "ORCID iD-nizi daxil edərək sizə göndərilən mesajları oxuyun.",
+    "orcidLabel": "ORCID iD",
+    "checkBtn": "Yoxla",
+    "noMessages": "Mesaj yoxdur",
+    "noMessagesDesc": "Hələ heç kim sizə mesaj göndərməyib.",
+    "found": "mesaj tapıldı",
+    "sendTitle": "Mesaj göndər",
+    "senderName": "Adınız",
+    "senderOrcid": "ORCID iD-niz",
+    "messageText": "Mesajınız",
+    "sendBtn": "Mesaj Göndər",
+    "sending": "Göndərilir...",
+    "sentTitle": "Mesaj göndərildi!",
+    "sentDesc": "email bildirişi alacaq.",
+    "closeBtn": "Bağla",
+    "networkError": "Şəbəkə xətası.",
+    "generalError": "Xəta baş verdi."
+  }
+}
